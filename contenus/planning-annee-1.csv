@@ -1,0 +1,173 @@
+n,id,semaine_cible,date_indicative,periode,module,titre,type,objectif,outil,porte_parent,duree_min
+1,M0-S01,2026-12-21,2026-12-21,vacances,M0,"Bienvenue : le programme, l'application, le journal",notion,"Il sait où trouver sa séance du jour, ses points et son journal, et a choisi son habillage.",Application,oui,45
+2,M0-S02,2026-12-21,2026-12-21,vacances,M0,Mon poste de travail,pratique,Il a une session Windows à son nom et un dossier de travail rangé et sauvegardé.,Windows,oui,45
+3,M0-S03,2026-12-21,2026-12-22,vacances,M0,Apprendre à chercher,notion,"Il formule une recherche en mots-clés, en français et en anglais, et repère une source fiable.",Navigateur,non,45
+4,M0-S04,2026-12-21,2026-12-22,vacances,M0,Première fiche de recherche,pratique,"Il rédige une fiche « j'ai cherché quoi, où, qu'est-ce que j'ai trouvé » sur une question donnée.",Application,non,45
+5,M0-S05,2026-12-21,2026-12-23,vacances,M0,La règle des indices et des 20 minutes,notion,Il explique comment se débloquent les indices et pourquoi on note ses essais.,Application,non,45
+6,M0-S06,2026-12-21,2026-12-23,vacances,M0,Premier défi « trouve le drapeau »,pratique,"Il résout une énigme d'observation sans technique, en notant ses essais.",Application,non,45
+7,M0-S07,2026-12-21,2026-12-24,vacances,M0,Mission M0 : une recherche complète,mission,"Il mène une recherche notée de bout en bout sur un défi, avec 20 minutes avant le premier indice.",Application,non,45
+8,M0-S08,2026-12-21,2026-12-24,vacances,M0,Restitution M0,restitution,Il présente sa méthode en 5 minutes et répond à 3 questions.,Oral,oui,45
+9,M1-S01,2026-12-28,2026-12-28,vacances,M1,Ce que dit la loi,notion,Il cite les trois niveaux de peine de l'article 323-1 du Code pénal.,Application,non,45
+10,M1-S02,2026-12-28,2026-12-28,vacances,M1,Cas réel : Pronote à Rennes,pratique,"Il analyse ce que les deux lycéens ont fait, ce qui était interdit et ce qu'ils ont risqué.",Application,non,45
+11,M1-S03,2026-12-28,2026-12-29,vacances,M1,"Mineur, et alors ?",notion,"Il explique pourquoi être mineur ne protège pas, et ce que visent les articles 323-2 et 323-3-1.",Application,non,45
+12,M1-S04,2026-12-28,2026-12-29,vacances,M1,Pirate ou professionnel : l'autorisation,notion,Il explique avec ses mots la seule différence entre un pirate et un professionnel autorisé.,Application,non,45
+13,M1-S05,2026-12-28,2026-12-30,vacances,M1,Tomber sur une faille par hasard,pratique,"Il choisit la bonne réaction dans 6 scénarios (ENT, jeu en ligne, wifi).",Application,non,45
+14,M1-S06,2026-12-28,2026-12-30,vacances,M1,Première cible autorisée : Bandit niveau 0,pratique,Il se connecte en SSH au niveau 0 d'OverTheWire Bandit et lit son premier fichier.,OverTheWire Bandit,oui,45
+15,M1-S07,2026-12-28,2026-12-31,vacances,M1,Mission M1 : analyser un cas inconnu,mission,Il réussit le quiz final et analyse seul un cas qu'il n'a jamais vu.,Application,non,45
+16,M1-S08,2026-12-28,2026-12-31,vacances,M1,Restitution M1 et charte familiale,restitution,"Il présente le cadre légal, puis signe la charte avec vous.","Oral, charte imprimée",oui,45
+17,M2-S01,2027-01-04,2027-01-04,cours,M2,Les composants d'un ordinateur,notion,"Il nomme le rôle du processeur, de la mémoire vive, du stockage et de la carte mère.",Application,non,45
+18,M2-S02,2027-01-04,2027-01-05,cours,M2,Inventaire de mon PC,pratique,"Il relève processeur, mémoire vive et disque de son PC dans les informations système.",Windows,non,45
+19,M2-S03,2027-01-04,2027-01-06,cours,M2,Le binaire : compter avec deux doigts,notion,Il compte de 0 à 15 en binaire et explique pourquoi l'ordinateur compte ainsi.,Application,non,45
+20,M2-S04,2027-01-04,2027-01-07,cours,M2,Conversions décimal et binaire,pratique,Il convertit 10 nombres dans les deux sens sans calculatrice.,Application,non,45
+21,M2-S05,2027-01-04,2027-01-08,cours,M2,L'hexadécimal et les octets,notion,"Il convertit un octet entre binaire, décimal et hexadécimal.",Application,non,45
+22,M2-S06,2027-01-11,2027-01-11,cours,M2,Quiz : conversions et composants,quiz,Il obtient au moins 70 % et réexplique ses erreurs.,Application,non,45
+23,M2-S07,2027-01-11,2027-01-12,cours,M2,Système d'exploitation et processus,notion,Il explique ce qu'est un processus et le rôle du système d'exploitation.,Application,non,45
+24,M2-S08,2027-01-11,2027-01-13,cours,M2,Qui consomme quoi ?,pratique,"Il retrouve dans le gestionnaire des tâches le processus qui consomme le plus, jeu lancé ou non.",Gestionnaire des tâches,non,45
+25,M2-S09,2027-01-11,2027-01-14,cours,M2,Mission M2,mission,"Schéma de mémoire, 5 conversions et identification d'un processus.",Application,non,45
+26,M2-S10,2027-01-11,2027-01-15,cours,M2,Restitution M2,restitution,Il explique le trajet d'un clic dans l'ordinateur en 5 minutes.,Oral,oui,45
+27,M3-S01,2027-01-18,2027-01-18,cours,M3,Le terminal et l'installation de Linux,notion,Il installe WSL 2 et Ubuntu avec vous et ouvre son premier terminal.,"WSL 2, Ubuntu",oui,45
+28,M3-S02,2027-01-18,2027-01-19,cours,M3,"Se repérer : pwd, ls, cd",pratique,Il se déplace dans l'arborescence et dit toujours où il se trouve.,Terminal,non,45
+29,M3-S03,2027-01-18,2027-01-20,cours,M3,Chemins absolus et relatifs,notion,"Il distingue /home/elyes, ~, . et .. et choisit le bon chemin.",Terminal,non,45
+30,M3-S04,2027-01-18,2027-01-21,cours,M3,"Créer, copier, déplacer",pratique,"Il crée, copie, renomme et déplace des fichiers et dossiers (mkdir, touch, cp, mv).",Terminal,non,45
+31,M3-S05,2027-01-18,2027-01-22,cours,M3,Quiz et lecture de fichiers,quiz,"Il lit un fichier avec cat, less, head et tail, et passe le quiz à 70 %.",Terminal,non,45
+32,M3-S06,2027-01-25,2027-01-25,cours,M3,SSH : se connecter à une autre machine,notion,Il explique ce que fait SSH et passe le niveau Bandit 0 à 1.,OverTheWire Bandit,non,45
+33,M3-S07,2027-01-25,2027-01-26,cours,M3,Bandit 1 à 3 : noms de fichiers piégés,pratique,"Il ouvre des fichiers nommés -, avec espaces ou cachés.",OverTheWire Bandit,non,45
+34,M3-S08,2027-01-25,2027-01-27,cours,M3,Le manuel : man et --help,notion,Il trouve seul une option dans le manuel en anglais.,Terminal,non,45
+35,M3-S09,2027-01-25,2027-01-28,cours,M3,Chercher sans fouiller : find et file,pratique,Il trouve un fichier par sa taille et son type avec find et file (Bandit 4 à 6).,"Terminal, OverTheWire Bandit",non,45
+36,M3-S10,2027-01-25,2027-01-29,cours,M3,find avancé et les erreurs,pratique,Il cherche par propriétaire et masque les erreurs avec 2>/dev/null (Bandit 6 à 7).,OverTheWire Bandit,non,45
+37,M3-S11,2027-02-01,2027-02-01,cours,M3,grep et les tubes,notion,Il enchaîne deux commandes avec | et filtre un texte avec grep (Bandit 7 à 8).,OverTheWire Bandit,non,45
+38,M3-S12,2027-02-01,2027-02-02,cours,M3,"Trier et compter : sort, uniq, wc",pratique,Il trouve la seule ligne unique d'un fichier (Bandit 8 à 9).,OverTheWire Bandit,non,45
+39,M3-S13,2027-02-01,2027-02-03,cours,M3,Quiz de mi-module,quiz,Il obtient au moins 70 % et révise 15 mots du glossaire.,Application,non,45
+40,M3-S14,2027-02-01,2027-02-04,cours,M3,Les droits des fichiers,notion,Il lit les droits rwx dans ls -l et les modifie avec chmod.,Terminal,non,45
+41,M3-S15,2027-02-01,2027-02-05,cours,M3,Utilisateurs et groupes,pratique,"Il utilise whoami, id et sudo, et explique pourquoi on évite d'être administrateur.",Terminal,non,45
+42,M3-S16,2027-02-08,2027-02-08,cours,M3,Texte caché : strings et base64,notion,Il extrait du texte lisible et décode du base64 (Bandit 9 à 11).,OverTheWire Bandit,non,45
+43,M3-S17,2027-02-08,2027-02-09,cours,M3,Décaler les lettres : tr,pratique,Il décode un texte en ROT13 avec tr (Bandit 11 à 12).,OverTheWire Bandit,non,45
+44,M3-S18,2027-02-08,2027-02-10,cours,M3,Fichiers compressés en cascade,pratique,Il identifie et décompresse une archive en plusieurs couches (Bandit 12 à 13).,OverTheWire Bandit,non,45
+45,M3-S19,2027-02-08,2027-02-11,cours,M3,Mission M3 : Bandit 13 à 15,mission,Il atteint le niveau 15 et réussit le défi « sans souris » de l'application.,OverTheWire Bandit,non,45
+46,M3-S20,2027-02-08,2027-02-12,cours,M3,Restitution M3,restitution,Il montre en direct 3 commandes et explique les droits d'un fichier.,"Oral, terminal",oui,45
+47,M4-S01,2027-02-15,2027-02-15,vacances,M4,Comment on vole un compte,notion,"Il décrit 3 façons de voler un compte de jeu : hameçonnage, réutilisation, fuite.",Application,non,45
+48,M4-S02,2027-02-15,2027-02-15,vacances,M4,Un mot de passe robuste,pratique,Il compare la robustesse de phrases de passe d'exemple (jamais ses vrais mots de passe).,Application,non,45
+49,M4-S03,2027-02-15,2027-02-16,vacances,M4,Le gestionnaire de mots de passe,notion,Il explique le principe du coffre-fort et du mot de passe maître.,Application,non,45
+50,M4-S04,2027-02-15,2027-02-17,vacances,M4,Installer son gestionnaire,pratique,Il installe Bitwarden ou KeePassXC avec vous et y range ses comptes.,Bitwarden ou KeePassXC,oui,45
+51,M4-S05,2027-02-15,2027-02-17,vacances,M4,La double authentification,notion,"Il explique la différence entre code SMS, application et clé physique.",Application,non,45
+52,M4-S06,2027-02-15,2027-02-18,vacances,M4,Activer la double authentification,pratique,"Il l'active sur sa messagerie et ses comptes de jeu, avec vous.",Comptes en ligne,oui,45
+53,M4-S07,2027-02-15,2027-02-19,vacances,M4,Quiz : comptes et mots de passe,quiz,Il obtient au moins 70 % et révise le glossaire.,Application,non,45
+54,M4-S08,2027-02-15,2027-02-19,vacances,M4,Anatomie d'un faux courriel,notion,"Il repère expéditeur, lien et urgence trompeurs dans un courriel.",Application,non,45
+55,M4-S09,2027-02-22,2027-02-22,vacances,M4,Chasse au faux : 10 courriels,pratique,Il trie 10 courriels et justifie chaque choix.,Application,non,45
+56,M4-S10,2027-02-22,2027-02-22,vacances,M4,"Mises à jour, sauvegardes, antivirus",notion,Il explique à quoi sert chacun et ce qu'il protège.,Application,non,45
+57,M4-S11,2027-02-22,2027-02-23,vacances,M4,Vérifier et sauvegarder,pratique,Il vérifie les mises à jour de son PC et sauvegarde son dossier de travail.,Windows,non,45
+58,M4-S12,2027-02-22,2027-02-24,vacances,M4,Les fuites de données,notion,Il vérifie si son adresse a fui et sait quoi faire si c'est le cas.,Have I Been Pwned,non,45
+59,M4-S13,2027-02-22,2027-02-24,vacances,M4,Préparer l'audit de la famille,pratique,Il prépare une grille d'entretien et obtient votre accord.,Application,oui,45
+60,M4-S14,2027-02-22,2027-02-25,vacances,M4,Audit de la famille : entretiens,pratique,"Il interroge chaque membre de la famille, sans noter aucun mot de passe.",Application,oui,45
+61,M4-S15,2027-02-22,2027-02-26,vacances,M4,Mission M4,mission,8 courriels sur 10 repérés et rapport d'audit avec recommandations.,Application,non,45
+62,M4-S16,2027-02-22,2027-02-26,vacances,M4,Restitution M4,restitution,Il présente l'audit à la famille et ses recommandations.,Oral,oui,45
+63,M5-S01,2027-03-01,2027-03-01,cours,M5,"Un réseau, c'est quoi ?",notion,"Il décrit le rôle de la box, du wifi et du câble à la maison.",Application,non,45
+64,M5-S02,2027-03-01,2027-03-02,cours,M5,Mes adresses IP,pratique,Il trouve son adresse IP locale avec ipconfig et son adresse publique.,Invite de commandes,non,45
+65,M5-S03,2027-03-01,2027-03-03,cours,M5,Adresse IP et masque,notion,Il explique l'adresse IP comme une adresse postale et lit un masque /24.,Application,non,45
+66,M5-S04,2027-03-01,2027-03-04,cours,M5,"Le DNS, l'annuaire d'Internet",notion,Il explique comment un nom de site devient une adresse IP.,Application,non,45
+67,M5-S05,2027-03-01,2027-03-05,cours,M5,Interroger le DNS : nslookup,pratique,Il trouve l'adresse IP de 5 sites et compare les réponses.,Invite de commandes,non,45
+68,M5-S06,2027-03-08,2027-03-08,cours,M5,Quiz : IP et DNS,quiz,Il obtient au moins 70 % et révise le glossaire.,Application,non,45
+69,M5-S07,2027-03-08,2027-03-09,cours,M5,Ports et protocoles,notion,"Il explique les ports comme les portes d'un immeuble, exemples tirés des jeux en ligne.",Application,non,45
+70,M5-S08,2027-03-08,2027-03-10,cours,M5,Quelles connexions sur mon PC ?,pratique,"Il liste ses connexions avec netstat, jeu lancé ou non, et les commente.",Invite de commandes,non,45
+71,M5-S09,2027-03-08,2027-03-11,cours,M5,Le voyage d'une requête,notion,Il raconte le chemin d'une requête du navigateur jusqu'au site.,Application,non,45
+72,M5-S10,2027-03-08,2027-03-12,cours,M5,Suivre le chemin : tracert,pratique,Il suit le trajet vers un site et repère sa box et son fournisseur.,Invite de commandes,non,45
+73,M5-S11,2027-03-15,2027-03-15,cours,M5,Wireshark : regarder les paquets,notion,Il installe Wireshark avec vous et rappelle la règle : son poste uniquement.,Wireshark,oui,45
+74,M5-S12,2027-03-15,2027-03-16,cours,M5,Capturer une requête DNS,pratique,Il capture puis commente une requête DNS et sa réponse.,Wireshark,non,45
+75,M5-S13,2027-03-15,2027-03-17,cours,M5,Un réseau simulé,pratique,Il relie 2 ordinateurs et un routeur dans Packet Tracer et les fait communiquer.,Cisco Packet Tracer,oui,45
+76,M5-S14,2027-03-15,2027-03-18,cours,M5,Mission M5,mission,Il explique le chemin d'une requête et commente une capture DNS.,Wireshark,non,45
+77,M5-S15,2027-03-15,2027-03-19,cours,M5,Restitution M5,restitution,Il dessine et raconte le voyage d'une requête en 5 minutes.,Oral,oui,45
+78,M6-S01,2027-03-22,2027-03-22,cours,M6,"Programmer, c'est quoi ?",notion,Il installe Python et Thonny avec vous et lance son premier programme.,"Python, Thonny",oui,45
+79,M6-S02,2027-03-22,2027-03-23,cours,M6,print et variables,pratique,Il stocke et affiche des informations sur son équipe préférée.,Thonny,non,45
+80,M6-S03,2027-03-22,2027-03-24,cours,M6,input et calculs,notion,Il demande une valeur à l'utilisateur et fait un calcul.,Thonny,non,45
+81,M6-S04,2027-03-22,2027-03-25,cours,M6,Calculateur de score,pratique,Il écrit un programme qui calcule les points d'une équipe au classement.,Thonny,non,45
+82,M6-S05,2027-03-22,2027-03-26,cours,M6,Les conditions,notion,"Il utilise if, elif et else pour prendre une décision.",Thonny,non,45
+83,M6-S06,2027-03-29,2027-03-29,cours,M6,Le videur,pratique,Il écrit un programme qui laisse entrer selon l'âge et un mot de passe.,Thonny,non,45
+84,M6-S07,2027-03-29,2027-03-30,cours,M6,Quiz : variables et conditions,quiz,Il obtient au moins 70 % et réexplique ses erreurs.,Application,non,45
+85,M6-S08,2027-03-29,2027-03-31,cours,M6,La boucle while,notion,Il répète une action tant qu'une condition est vraie.,Thonny,non,45
+86,M6-S09,2027-03-29,2027-04-01,cours,M6,Jeu : devine le nombre,pratique,Il programme un jeu de devinette avec indices plus et moins.,Thonny,non,45
+87,M6-S10,2027-03-29,2027-04-02,cours,M6,La boucle for,notion,Il parcourt une suite de nombres avec for et range.,Thonny,non,45
+88,M6-S11,2027-04-05,2027-04-05,cours,M6,Tables et motifs,pratique,Il affiche des tables et des motifs avec des boucles.,Thonny,non,45
+89,M6-S12,2027-04-05,2027-04-06,cours,M6,Les chaînes de caractères,notion,"Il parcourt un texte, compte ses lettres et change la casse.",Thonny,non,45
+90,M6-S13,2027-04-05,2027-04-07,cours,M6,Analyse d'un mot de passe,pratique,"Il compte longueur, chiffres et majuscules d'un mot de passe d'exemple.",Thonny,non,45
+91,M6-S14,2027-04-05,2027-04-08,cours,M6,Quiz de mi-module,quiz,Il obtient au moins 70 % et révise le glossaire.,Application,non,45
+92,M6-S15,2027-04-05,2027-04-09,cours,M6,Les listes,notion,"Il crée, parcourt et modifie une liste.",Thonny,non,45
+93,M6-S16,2027-04-12,2027-04-12,vacances,M6,Classement d'un championnat,pratique,Il trie une liste d'équipes par points.,Thonny,non,45
+94,M6-S17,2027-04-12,2027-04-12,vacances,M6,Les fonctions,notion,Il écrit une fonction avec paramètres et valeur de retour.,Thonny,non,45
+95,M6-S18,2027-04-12,2027-04-13,vacances,M6,Découper en fonctions,pratique,Il réorganise un programme existant en 3 fonctions.,Thonny,non,45
+96,M6-S19,2027-04-12,2027-04-14,vacances,M6,Les dictionnaires,notion,Il associe des clés et des valeurs.,Thonny,non,45
+97,M6-S20,2027-04-12,2027-04-14,vacances,M6,L'effectif d'une équipe,pratique,"Il gère un effectif (joueur, poste, note) avec un dictionnaire.",Thonny,non,45
+98,M6-S21,2027-04-12,2027-04-15,vacances,M6,Lire et écrire un fichier,notion,Il lit un fichier texte ligne par ligne et écrit un résultat.,Thonny,non,45
+99,M6-S22,2027-04-12,2027-04-16,vacances,M6,La liste des mots de passe courants,pratique,Il lit une liste fournie et vérifie si un mot de passe d'exemple y figure.,Thonny,non,45
+100,M6-S23,2027-04-12,2027-04-16,vacances,M6,Lire une erreur,notion,Il lit un message d'erreur Python et cherche sa cause en anglais.,Thonny,non,45
+101,M6-S24,2027-04-19,2027-04-19,vacances,M6,Chasse aux bugs,pratique,Il répare 5 programmes cassés en notant sa démarche.,Thonny,non,45
+102,M6-S25,2027-04-19,2027-04-19,vacances,M6,"Quiz : listes, fonctions, fichiers",quiz,Il obtient au moins 70 % et réexplique ses erreurs.,Application,non,45
+103,M6-S26,2027-04-19,2027-04-20,vacances,M6,Projet guidé (1) : le testeur,pratique,Il écrit le cœur du testeur de robustesse.,Thonny,non,45
+104,M6-S27,2027-04-19,2027-04-21,vacances,M6,Projet guidé (2) : la liste noire,pratique,Il ajoute la vérification dans la liste des mots de passe courants.,Thonny,non,45
+105,M6-S28,2027-04-19,2027-04-21,vacances,M6,Projet guidé (3) : score et conseils,pratique,Il calcule un score et affiche des conseils.,Thonny,non,45
+106,M6-S29,2027-04-19,2027-04-22,vacances,M6,Relire et expliquer,pratique,Il commente son code et rédige son fichier d'explication.,Thonny,non,45
+107,M6-S30,2027-04-19,2027-04-23,vacances,M6,Mission M6 : 50 lignes écrites seul,mission,"Il écrit seul un programme de 50 lignes avec boucles, fonctions et fichier.",Thonny,non,45
+108,M6-S31,2027-04-19,2027-04-23,vacances,M6,Restitution M6,restitution,Il fait tourner son programme devant vous et modifie une règle en direct.,"Oral, Thonny",oui,45
+109,M7-S01,2027-04-26,2027-04-26,cours,M7,Quand on tape une adresse,notion,"Il explique client, serveur et adresse web (URL).",Application,non,45
+110,M7-S02,2027-04-26,2027-04-27,cours,M7,Ma première page HTML,pratique,Il crée une page avec un titre et un paragraphe et l'ouvre dans le navigateur.,"VS Code, navigateur",non,45
+111,M7-S03,2027-04-26,2027-04-28,cours,M7,"HTML : liens, images, formulaires",notion,"Il ajoute un lien, une image et un formulaire.",VS Code,non,45
+112,M7-S04,2027-04-26,2027-04-29,cours,M7,La page de mon équipe,pratique,Il construit une page complète avec formulaire.,VS Code,non,45
+113,M7-S05,2027-04-26,2027-04-30,cours,M7,HTTP : requêtes et réponses,notion,"Il explique GET, POST et les codes 200, 404 et 500.",Application,non,45
+114,M7-S06,2027-05-03,2027-05-03,cours,M7,L'onglet Réseau du navigateur,pratique,Il lit une requête et sa réponse dans les outils de développement.,Firefox ou Chrome,non,45
+115,M7-S07,2027-05-03,2027-05-04,cours,M7,Cookies et sessions,notion,Il explique pourquoi on reste connecté et ce qu'est un cookie de session.,Navigateur,non,45
+116,M7-S08,2027-05-03,2027-05-05,cours,M7,Quiz : le web,quiz,Il obtient au moins 70 % et révise le glossaire.,Application,non,45
+117,M7-S09,2027-05-03,2027-05-06,cours,M7,Mission M7,mission,"Page HTML, lecture commentée d'une requête et explication des cookies.",Navigateur,non,45
+118,M7-S10,2027-05-03,2027-05-07,cours,M7,Restitution M7,restitution,Il montre sa page et explique ce que fait le navigateur.,Oral,oui,45
+119,BR-S01,2027-05-10,2027-05-10,brevet,BR,Entretien 1 : glossaire et Bandit,quiz,Il révise le glossaire et rejoue un niveau Bandit au choix.,"Application, Bandit",non,45
+120,BR-S02,2027-05-17,2027-05-17,brevet,BR,Entretien 2 : un défi Hackropole,pratique,Il résout un défi de niveau introduction.,Hackropole,non,45
+121,BR-S03,2027-05-24,2027-05-24,brevet,BR,Entretien 3 : révisions espacées,quiz,Il repasse les questions ratées de l'année.,Application,non,45
+122,BR-S04,2027-05-31,2027-05-31,brevet,BR,Entretien 4 : un défi picoCTF,pratique,Il résout un défi facile (compte créé avec vous).,picoCTF,oui,45
+123,BR-S05,2027-06-07,2027-06-07,brevet,BR,Entretien 5 : glossaire,quiz,Il révise 30 mots du glossaire.,Application,non,45
+124,BR-S06,2027-06-14,2027-06-14,brevet,BR,Entretien 6 : défi libre,pratique,Il choisit un défi dans la zone libre.,Au choix,non,45
+125,M8-S01,2027-07-12,2027-07-12,vacances,M8,Les codes secrets dans l'histoire,notion,Il chiffre un message avec le code de César à la main.,Application,non,45
+126,M8-S02,2027-07-12,2027-07-12,vacances,M8,César en Python,pratique,Il programme le chiffrement et le déchiffrement de César.,Thonny,non,45
+127,M8-S03,2027-07-12,2027-07-13,vacances,M8,Casser César,notion,Il explique pourquoi 26 essais suffisent (force brute).,Application,non,45
+128,M8-S04,2027-07-12,2027-07-14,vacances,M8,Le casseur de César,pratique,Il programme un casseur qui teste toutes les clés.,Thonny,non,45
+129,M8-S05,2027-07-12,2027-07-14,vacances,M8,L'analyse de fréquence,notion,Il explique pourquoi le E trahit un texte chiffré.,Application,non,45
+130,M8-S06,2027-07-12,2027-07-15,vacances,M8,Casser une substitution,pratique,Il casse un message chiffré par substitution grâce aux fréquences.,"Thonny, application",non,45
+131,M8-S07,2027-07-12,2027-07-16,vacances,M8,Quiz : chiffrements classiques,quiz,Il obtient au moins 70 % et réexplique ses erreurs.,Application,non,45
+132,M8-S08,2027-07-12,2027-07-16,vacances,M8,Encoder n'est pas chiffrer,notion,"Il distingue encodage (base64, hexadécimal) et chiffrement.",CyberChef,non,45
+133,M8-S09,2027-07-19,2027-07-19,vacances,M8,Les recettes de CyberChef,pratique,Il enchaîne plusieurs décodages pour retrouver un message.,CyberChef,non,45
+134,M8-S10,2027-07-19,2027-07-19,vacances,M8,Le XOR,notion,Il calcule un XOR à la main et explique pourquoi il est réversible.,Application,non,45
+135,M8-S11,2027-07-19,2027-07-20,vacances,M8,XOR en pratique,pratique,Il chiffre et déchiffre avec XOR dans CyberChef et en Python.,"CyberChef, Thonny",non,45
+136,M8-S12,2027-07-19,2027-07-21,vacances,M8,Les empreintes (hash),notion,Il explique qu'une empreinte ne se « déchiffre » pas.,CyberChef,non,45
+137,M8-S13,2027-07-19,2027-07-21,vacances,M8,Pourquoi stocker l'empreinte,pratique,"Il explique pourquoi un site stocke l'empreinte d'un mot de passe, et le rôle d'un dictionnaire.",Thonny,non,45
+138,M8-S14,2027-07-19,2027-07-22,vacances,M8,Défis crypto faciles,pratique,Il résout 3 défis de cryptographie de niveau introduction.,"Hackropole, picoCTF",non,45
+139,M8-S15,2027-07-19,2027-07-23,vacances,M8,Mission M8,mission,"Casser un César, une chaîne d'encodages et un XOR, puis expliquer les empreintes.","CyberChef, Thonny",non,45
+140,M8-S16,2027-07-19,2027-07-23,vacances,M8,Restitution M8,restitution,"Il explique la différence entre encoder, chiffrer et hacher.",Oral,oui,45
+141,M9-S01,2027-08-02,2027-08-02,vacances,M9,Lancement de la Mission Maison,notion,"Il connaît les 5 livrables, la grille, et a votre accord pour l'inventaire.",Application,oui,45
+142,M9-S02,2027-08-02,2027-08-02,vacances,M9,Inventaire des appareils,pratique,Il liste les appareils du foyer avec leur type et leur utilisateur.,Application,non,45
+143,M9-S03,2027-08-02,2027-08-03,vacances,M9,Le rôle de la box,pratique,"Il consulte avec vous l'interface de la box, sans rien modifier.",Navigateur,oui,45
+144,M9-S04,2027-08-02,2027-08-04,vacances,M9,Le schéma du réseau,pratique,"Il dessine le réseau familial, la box au centre.",Papier ou draw.io,non,45
+145,M9-S05,2027-08-02,2027-08-04,vacances,M9,Capture d'une visite de site,pratique,Il capture une visite de site sur son propre poste.,Wireshark,non,45
+146,M9-S06,2027-08-02,2027-08-05,vacances,M9,Commenter la capture : DNS,pratique,Il commente la question et la réponse DNS.,Wireshark,non,45
+147,M9-S07,2027-08-02,2027-08-06,vacances,M9,Commenter la capture : HTTPS,pratique,Il commente la connexion et ce que le chiffrement cache.,Wireshark,non,45
+148,M9-S08,2027-08-02,2027-08-06,vacances,M9,Point d'étape 1,quiz,Il s'auto-évalue sur la grille pour les livrables 1 et 2.,Application,non,45
+149,M9-S09,2027-08-09,2027-08-09,vacances,M9,Programme : cahier des charges,pratique,Il écrit ce que son programme devra faire.,Thonny,non,45
+150,M9-S10,2027-08-09,2027-08-09,vacances,M9,Programme : le générateur,pratique,Il programme le générateur de mots de passe.,Thonny,non,45
+151,M9-S11,2027-08-09,2027-08-10,vacances,M9,Programme : le testeur,pratique,Il intègre le testeur de robustesse.,Thonny,non,45
+152,M9-S12,2027-08-09,2027-08-11,vacances,M9,Programme : tests,pratique,"Il teste son programme sur 10 cas, dont des cas pièges.",Thonny,non,45
+153,M9-S13,2027-08-09,2027-08-11,vacances,M9,Programme : fichier d'explication,pratique,Il rédige le mode d'emploi de son programme.,Thonny,non,45
+154,M9-S14,2027-08-09,2027-08-12,vacances,M9,Audit : mise à jour des entretiens,pratique,Il refait le point avec la famille depuis l'audit de février.,Application,oui,45
+155,M9-S15,2027-08-09,2027-08-13,vacances,M9,Audit : analyse,pratique,Il classe les risques trouvés par gravité.,Application,non,45
+156,M9-S16,2027-08-09,2027-08-13,vacances,M9,Audit : 5 recommandations,pratique,"Il rédige 5 recommandations classées : qui, quoi, pourquoi.",Application,non,45
+157,M9-S17,2027-08-16,2027-08-16,vacances,M9,Point d'étape 2,quiz,Il s'auto-évalue sur la grille pour les livrables 3 et 4.,Application,non,45
+158,M9-S18,2027-08-16,2027-08-16,vacances,M9,Écrire un write-up,notion,"Il connaît le modèle : énoncé, essais, solution, ce que j'ai appris.",Application,non,45
+159,M9-S19,2027-08-16,2027-08-17,vacances,M9,Write-up 1,pratique,Il rédige le write-up de son défi préféré de l'année.,Application,non,45
+160,M9-S20,2027-08-16,2027-08-18,vacances,M9,Write-up 2,pratique,Il rédige un deuxième write-up.,Application,non,45
+161,M9-S21,2027-08-16,2027-08-18,vacances,M9,Write-up 3,pratique,Il rédige un troisième write-up.,Application,non,45
+162,M9-S22,2027-08-16,2027-08-19,vacances,M9,Préparer la présentation,pratique,Il prépare des diapositives pour 10 minutes.,Au choix,non,45
+163,M9-S23,2027-08-16,2027-08-20,vacances,M9,Dépôt des 5 livrables,mission,Il dépose les 5 livrables et fait une répétition chronométrée.,Application,non,45
+164,M9-S24,2027-08-16,2027-08-20,vacances,M9,Présentation de la Mission Maison,restitution,"Il présente son projet 10 minutes devant vous, grille D2.",Oral,oui,45
+165,BI-S01,2027-08-23,2027-08-23,vacances,BI,Le grand quiz de l'année,quiz,Il repasse les notions de toute l'année.,Application,non,45
+166,BI-S02,2027-08-23,2027-08-23,vacances,BI,Bandit au-delà du niveau 15,pratique,"Il rejoue jusqu'au niveau 15 avec ses notes, puis tente la suite.",OverTheWire Bandit,non,45
+167,BI-S03,2027-08-23,2027-08-24,vacances,BI,Défis libres Hackropole,pratique,Il résout des défis au choix.,Hackropole,non,45
+168,BI-S04,2027-08-23,2027-08-25,vacances,BI,Défis libres picoCTF,pratique,Il résout des défis au choix.,picoCTF,non,45
+169,BI-S05,2027-08-23,2027-08-25,vacances,BI,Glossaire : objectif 100 mots,pratique,Il vise le badge Polyglotte.,Application,non,45
+170,BI-S06,2027-08-23,2027-08-26,vacances,BI,Mon bilan personnel,pratique,"Il écrit ce qu'il a appris, ce qui l'a fait bloquer, ce qu'il veut en année 2.",Application,non,45
+171,BI-S07,2027-08-23,2027-08-27,vacances,BI,Vérification des critères de passage,mission,Il vérifie avec vous chaque critère de la grille D3.,Application,oui,45
+172,BI-S08,2027-08-23,2027-08-27,vacances,BI,Entretien de fin d'année,restitution,Il fixe avec vous ses objectifs de l'année 2.,Oral,oui,45

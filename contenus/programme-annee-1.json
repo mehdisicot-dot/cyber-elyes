@@ -1,0 +1,239 @@
+{
+  "type_fichier": "programme",
+  "version": 1,
+  "annee": 1,
+  "debut": "2026-12-21",
+  "fin": "2027-08-31",
+  "modules": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "BR",
+    "M8",
+    "M9",
+    "BI"
+  ],
+  "semaines": [
+    {
+      "lundi": "2026-12-21",
+      "periode": "vacances",
+      "seances_cibles": 8,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2026-12-28",
+      "periode": "vacances",
+      "seances_cibles": 8,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-01-04",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-01-11",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-01-18",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-01-25",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-02-01",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-02-08",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-02-15",
+      "periode": "vacances",
+      "seances_cibles": 8,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-02-22",
+      "periode": "vacances",
+      "seances_cibles": 8,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-03-01",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-03-08",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-03-15",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-03-22",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-03-29",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-04-05",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-04-12",
+      "periode": "vacances",
+      "seances_cibles": 8,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-04-19",
+      "periode": "vacances",
+      "seances_cibles": 8,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-04-26",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-05-03",
+      "periode": "cours",
+      "seances_cibles": 5,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-05-10",
+      "periode": "brevet",
+      "seances_cibles": 1,
+      "plafond_min": 60
+    },
+    {
+      "lundi": "2027-05-17",
+      "periode": "brevet",
+      "seances_cibles": 1,
+      "plafond_min": 60
+    },
+    {
+      "lundi": "2027-05-24",
+      "periode": "brevet",
+      "seances_cibles": 1,
+      "plafond_min": 60
+    },
+    {
+      "lundi": "2027-05-31",
+      "periode": "brevet",
+      "seances_cibles": 1,
+      "plafond_min": 60
+    },
+    {
+      "lundi": "2027-06-07",
+      "periode": "brevet",
+      "seances_cibles": 1,
+      "plafond_min": 60
+    },
+    {
+      "lundi": "2027-06-14",
+      "periode": "brevet",
+      "seances_cibles": 1,
+      "plafond_min": 60
+    },
+    {
+      "lundi": "2027-06-21",
+      "periode": "brevet",
+      "seances_cibles": 0,
+      "plafond_min": 60
+    },
+    {
+      "lundi": "2027-06-28",
+      "periode": "tampon",
+      "seances_cibles": 0,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-07-05",
+      "periode": "tampon",
+      "seances_cibles": 0,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-07-12",
+      "periode": "vacances",
+      "seances_cibles": 8,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-07-19",
+      "periode": "vacances",
+      "seances_cibles": 8,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-07-26",
+      "periode": "tampon",
+      "seances_cibles": 0,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-08-02",
+      "periode": "vacances",
+      "seances_cibles": 8,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-08-09",
+      "periode": "vacances",
+      "seances_cibles": 8,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-08-16",
+      "periode": "vacances",
+      "seances_cibles": 8,
+      "plafond_min": null
+    },
+    {
+      "lundi": "2027-08-23",
+      "periode": "vacances",
+      "seances_cibles": 8,
+      "plafond_min": null
+    }
+  ]
+}

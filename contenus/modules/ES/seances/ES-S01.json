@@ -1,0 +1,289 @@
+{
+  "type_fichier": "seance",
+  "version": 1,
+  "id": "ES-S01",
+  "module": "ES",
+  "numero": 1,
+  "numero_global": 1,
+  "titre": "Le faux mail du club",
+  "type": "notion",
+  "objectif": "Il repère le vrai domaine caché derrière un lien et trois indices d'un mail d'hameçonnage.",
+  "duree_min": 45,
+  "semaine_cible": "2026-12-14",
+  "porte_parent": {
+    "requise": false
+  },
+  "rappel": [
+    {
+      "id": "ES-S01-Q1",
+      "type": "qcm",
+      "enonce": "Dans cette application, au bout de combien de minutes de recherche le premier indice peut-il s'ouvrir ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Tout de suite"
+        },
+        {
+          "id": "b",
+          "texte": "5 minutes"
+        },
+        {
+          "id": "c",
+          "texte": "15 minutes, et 2 essais notés dans le journal"
+        },
+        {
+          "id": "d",
+          "texte": "Jamais : il n'y a pas d'indices"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "normalisation": [
+          "trim",
+          "minuscules"
+        ],
+        "sel": "ES-S01-Q1",
+        "empreintes": [
+          "24c0e2e1d7b523cfdf6e56919db0c08b477e88fbb081a4b73803fc8192f5de68"
+        ]
+      },
+      "explication": "Le palier 1 s'ouvre après 15 minutes, à condition d'avoir noté au moins 2 essais. Chercher d'abord, c'est le métier.",
+      "notion": "regles-indices"
+    },
+    {
+      "id": "ES-S01-Q2",
+      "type": "vrai_faux",
+      "enonce": "Si tu demandes un indice, tu perds des points.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "normalisation": [
+          "trim",
+          "minuscules"
+        ],
+        "sel": "ES-S01-Q2",
+        "empreintes": [
+          "b2d715494447e4b5b5aa2444254f839e9b6664fdd98279a3b21ccce1f9284c15"
+        ]
+      },
+      "explication": "Faux : il n'y a jamais de points négatifs. Un exercice réussi avec un indice rapporte simplement un peu moins (10 au lieu de 15).",
+      "notion": "regles-indices"
+    }
+  ],
+  "notion": {
+    "duree_min": 10,
+    "blocs": [
+      {
+        "type": "texte",
+        "markdown": "Tu reçois un mail : « Places gratuites pour le derby, clique vite ! ». Le logo du club est là, les couleurs aussi. C'est du [[phishing]] (hameçonnage en français) : un faux message qui imite un vrai pour te faire cliquer, puis taper ton mot de passe sur un faux site.\n\nLe logo, les couleurs, la signature : tout ça se copie en deux minutes. Ce qui ne se copie pas, c'est l'**adresse** du site. Et pour la lire, il faut savoir trouver le [[domain]]."
+      },
+      {
+        "type": "encadre",
+        "style": "astuce",
+        "markdown": "Une adresse web se lit **de droite à gauche** à partir du premier `/` après `https://`.\n\nDans `https://boutique.olympique-forez.fr/maillots`, le domaine, c'est `olympique-forez.fr` : les deux derniers morceaux avant le `/`. Le mot `boutique` devant n'est qu'un sous-dossier du propriétaire.\n\nDans `https://olympique-forez.fr.cadeau-club.net/billets`, le domaine, c'est `cadeau-club.net`. Le nom du club placé devant ne prouve rien : n'importe qui peut l'écrire."
+      },
+      {
+        "type": "texte",
+        "markdown": "Trois autres signes reviennent presque toujours :\n\n- **l'urgence** : « dans 24 h », « dernières places » ;\n- **l'adresse de l'expéditeur** ([[sender]]) qui ne correspond pas au club ;\n- **la demande d'identifiants** : un vrai club ne te demande jamais ton mot de passe ([[password]]) par mail.\n\nSur ordinateur, passe la souris sur un [[link]] **sans cliquer** : la vraie adresse s'affiche en bas à gauche de l'écran."
+      },
+      {
+        "type": "encadre",
+        "style": "loi",
+        "markdown": "Fabriquer et envoyer un faux mail comme celui-ci pour voler des comptes est un délit. Ici, on apprend à le **reconnaître**, sur un exemple inventé."
+      }
+    ],
+    "question_comprehension": {
+      "id": "ES-S01-Q3",
+      "type": "qcm",
+      "enonce": "Quel est le domaine de `https://www.stade-billets.fr.offres-vip.com/derby` ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "stade-billets.fr"
+        },
+        {
+          "id": "b",
+          "texte": "www.stade-billets.fr"
+        },
+        {
+          "id": "c",
+          "texte": "offres-vip.com"
+        },
+        {
+          "id": "d",
+          "texte": "derby"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "normalisation": [
+          "trim",
+          "minuscules"
+        ],
+        "sel": "ES-S01-Q3",
+        "empreintes": [
+          "f470e42e68d47a6893b5dc2c2aceb6c93d1b9d42c6ae8d896d3db77d345f3d67"
+        ]
+      },
+      "explication": "On lit de droite à gauche à partir du premier `/` : les deux derniers morceaux sont `offres-vip.com`. Tout ce qui est devant est choisi par le propriétaire de offres-vip.com, qui peut écrire ce qu'il veut.",
+      "notion": "domaine"
+    },
+    "mots_glossaire": [
+      "phishing",
+      "domain",
+      "link",
+      "sender",
+      "password"
+    ]
+  },
+  "pratique": {
+    "duree_min": 25,
+    "exercices": [
+      {
+        "id": "ES-S01-E1",
+        "titre": "Le vrai propriétaire du lien",
+        "consigne": "Voici le mail reçu par un supporter. Lis-le attentivement.\n\n```\nDe : Service Billetterie <billetterie@olympique-forez.support-fans.net>\nObjet : DERNIÈRES PLACES GRATUITES pour le derby !!!\n\nBonjour supporter,\n\nPour te remercier de ta fidélité, le club t'offre 2 places\npour le derby de samedi. Attention : offre valable 24 h.\n\nConfirme ton identité ici :\nhttps://olympique-forez.fr.espace-supporter.club-gratuit.org/connexion\n\nTu devras saisir ton identifiant et ton mot de passe du club.\n\nAllez le club !\nLe service billetterie\n\nP.S.\nFais vite, les places partent en quelques minutes.\nLes 200 premiers seulement.\nAttention aux faux mails qui circulent.\nGarde ce message précieusement.\nRéponds pas à ce mail, il est automatique.\nEnvoie le lien à tes potes supporters !\n```\n\n**Question : quel est le vrai domaine du lien de connexion ?** Tape-le exactement, sans `https://` ni `/`.\n\nNote dans ton journal chaque essai, même faux.",
+        "plateforme": null,
+        "difficulte": 1,
+        "duree_estimee_min": 8,
+        "validation": {
+          "mode": "empreinte",
+          "normalisation": [
+            "trim",
+            "minuscules"
+          ],
+          "sel": "ES-S01-E1",
+          "empreintes": [
+            "0cf3dde1ea8997fc59a2c24fe66a78655496df5a2867d33e27586dd63b39b316"
+          ]
+        },
+        "indices": [
+          {
+            "palier": 1,
+            "delai_min": 15,
+            "conditions": {
+              "essais": 2,
+              "recherches": 0,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "Relis l'encadré « astuce » de la notion : dans quel sens se lit une adresse, et à partir de quel caractère ?"
+          },
+          {
+            "palier": 2,
+            "delai_min": 25,
+            "conditions": {
+              "essais": 3,
+              "recherches": 1,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "La méthode : enlève `https://`, coupe tout ce qui suit le premier `/`. Dans ce qui reste, garde les **deux derniers morceaux** séparés par des points."
+          },
+          {
+            "palier": 3,
+            "delai_min": 40,
+            "conditions": {
+              "essais": 3,
+              "recherches": 2,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "Solution guidée :\n\n1. Sans `https://` : `olympique-forez.fr.espace-supporter.club-gratuit.org/connexion`.\n2. On coupe au premier `/` : `olympique-forez.fr.espace-supporter.club-gratuit.org`.\n3. Les deux derniers morceaux : `club-gratuit.org`.\n\nLe site appartient donc à celui qui possède club-gratuit.org, pas au club. `olympique-forez.fr` écrit devant est un déguisement.",
+            "reexplication_requise": true
+          }
+        ],
+        "rappel_legal": "Ce mail est inventé pour l'exercice : tu ne cliques sur rien, tu observes.",
+        "variante": "ZL-002-E1"
+      },
+      {
+        "id": "ES-S01-E2",
+        "titre": "Le message caché du P.S.",
+        "consigne": "Le pirate a laissé, sans le vouloir, une signature dans son mail. Regarde le **P.S.** du mail de l'exercice précédent, ligne par ligne. Quelque chose s'y cache.\n\nTrouve le mot caché et tape-le sous la forme `FLAG{MOT}`.",
+        "plateforme": null,
+        "difficulte": 1,
+        "duree_estimee_min": 8,
+        "validation": {
+          "mode": "empreinte",
+          "normalisation": [
+            "trim",
+            "minuscules",
+            "espaces_simples"
+          ],
+          "sel": "ES-S01-E2",
+          "empreintes": [
+            "d597080fe54a4b2bfa2e3b8bb649ace7cbd4a4dd5d7391c82177489ceb9e750a"
+          ]
+        },
+        "indices": [
+          {
+            "palier": 1,
+            "delai_min": 15,
+            "conditions": {
+              "essais": 2,
+              "recherches": 0,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "Ne lis pas les phrases : regarde leur **forme**. Chaque ligne commence par quoi ?"
+          },
+          {
+            "palier": 2,
+            "delai_min": 25,
+            "conditions": {
+              "essais": 3,
+              "recherches": 1,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "Prends la première lettre de chacune des 6 lignes du P.S., de haut en bas, et mets-les bout à bout. Cette technique s'appelle un **acrostiche**."
+          },
+          {
+            "palier": 3,
+            "delai_min": 40,
+            "conditions": {
+              "essais": 3,
+              "recherches": 2,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "Solution guidée : **F**ais, **L**es, **A**ttention, **G**arde, **R**éponds, **E**nvoie donnent FLAGRE. La réponse est `FLAG{FLAGRE}` (comme « pris en flagrant délit »).",
+            "reexplication_requise": true
+          }
+        ]
+      }
+    ]
+  },
+  "journal": {
+    "questions": [
+      "Ce que j'ai fait aujourd'hui",
+      "Où j'ai bloqué, et ce que j'ai essayé",
+      "Ce que j'ai appris (une phrase que je pourrais expliquer à papa)"
+    ]
+  },
+  "parent": {
+    "resume": "Elyes a appris à reconnaître un mail d'hameçonnage (phishing) : il sait lire le vrai propriétaire d'un lien, quel que soit le déguisement.",
+    "questions_hebdo": [
+      {
+        "question": "Je reçois un lien https://banque.fr.securite-compte.net/login. À qui appartient ce site ?",
+        "reponse_attendue": "À securite-compte.net, pas à la banque : on lit les deux derniers morceaux avant le premier /.",
+        "relance": "Et si c'était https://securite.banque.fr/login ?",
+        "signe_d_alerte": "Il répond « à la banque » parce que le mot banque apparaît dans l'adresse."
+      },
+      {
+        "question": "Donne-moi deux autres signes qui doivent faire douter d'un mail.",
+        "reponse_attendue": "L'urgence (« dans 24 h »), l'adresse de l'expéditeur qui ne colle pas, ou la demande de mot de passe.",
+        "signe_d_alerte": "Il ne cite que les fautes d'orthographe : les vrais pirates écrivent souvent sans faute."
+      }
+    ]
+  }
+}

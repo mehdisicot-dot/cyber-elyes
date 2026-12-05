@@ -1,0 +1,380 @@
+{
+  "type_fichier": "seance",
+  "version": 1,
+  "id": "ES-S02",
+  "module": "ES",
+  "numero": 2,
+  "numero_global": 2,
+  "titre": "Quiz : démasquer l'hameçonnage",
+  "type": "quiz",
+  "objectif": "Il obtient au moins 70 % au quiz et réexplique avec ses mots deux questions ratées.",
+  "duree_min": 45,
+  "semaine_cible": "2026-12-14",
+  "porte_parent": {
+    "requise": false
+  },
+  "rappel": [
+    {
+      "id": "ES-S02-Q1",
+      "type": "reponse_courte",
+      "enonce": "Comment dit-on « hameçonnage » en anglais ? (un mot)",
+      "validation": {
+        "mode": "empreinte",
+        "normalisation": [
+          "trim",
+          "minuscules",
+          "sans_accents",
+          "espaces_simples"
+        ],
+        "sel": "ES-S02-Q1",
+        "empreintes": [
+          "9cd7d2757e01faa06922b08751655d21a233f1b04e2ec3abf84aa56ea94f39c3"
+        ]
+      },
+      "explication": "*Phishing* : un mélange de *fishing* (la pêche) et de *phreaking*, un vieux mot de pirates du téléphone. On lance un appât et on attend que quelqu'un morde.",
+      "notion": "phishing"
+    },
+    {
+      "id": "ES-S02-Q2",
+      "type": "qcm",
+      "enonce": "Pour lire le domaine d'une adresse web, à partir de quel caractère coupes-tu ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Le premier point"
+        },
+        {
+          "id": "b",
+          "texte": "Le premier / après https://"
+        },
+        {
+          "id": "c",
+          "texte": "Le dernier tiret"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "normalisation": [
+          "trim",
+          "minuscules"
+        ],
+        "sel": "ES-S02-Q2",
+        "empreintes": [
+          "bc8cd5de7e2b9191bd52d2b2e555e882ab84b1cce443df80fa56a1099dc00784"
+        ]
+      },
+      "explication": "On coupe au premier `/` après `https://`, puis on garde les deux derniers morceaux séparés par des points.",
+      "notion": "domaine"
+    }
+  ],
+  "pratique": {
+    "duree_min": 0,
+    "exercices": []
+  },
+  "quiz": [
+    {
+      "id": "ES-S02-Q3",
+      "type": "qcm",
+      "enonce": "Quel est le domaine de `https://connexion.fc-roanne-officiel.com.gagner-maillot.fr/compte` ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "fc-roanne-officiel.com"
+        },
+        {
+          "id": "b",
+          "texte": "gagner-maillot.fr"
+        },
+        {
+          "id": "c",
+          "texte": "connexion.fc-roanne-officiel.com"
+        },
+        {
+          "id": "d",
+          "texte": "compte"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "normalisation": [
+          "trim",
+          "minuscules"
+        ],
+        "sel": "ES-S02-Q3",
+        "empreintes": [
+          "3d98d6350d29001b428f488bf3d29d0e5eb63f7b78786ad16ab97b2ed138b2f7"
+        ]
+      },
+      "explication": "Coupé au premier `/`, les deux derniers morceaux donnent `gagner-maillot.fr`. Le reste est du déguisement.",
+      "notion": "domaine"
+    },
+    {
+      "id": "ES-S02-Q4",
+      "type": "vrai_faux",
+      "enonce": "Un mail avec le vrai logo du club et sans aucune faute d'orthographe est forcément un vrai mail.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "normalisation": [
+          "trim",
+          "minuscules"
+        ],
+        "sel": "ES-S02-Q4",
+        "empreintes": [
+          "9825e36c0a1a45a9e1428efac8572c7ad5e3b64bf4c99fc655a713c67c8361c3"
+        ]
+      },
+      "explication": "Faux. Un logo se copie en un clic, et beaucoup de pirates écrivent très bien, surtout depuis que des outils corrigent leurs textes.",
+      "notion": "signes-phishing"
+    },
+    {
+      "id": "ES-S02-Q5",
+      "type": "qcm",
+      "enonce": "Sur ordinateur, comment voir la vraie adresse d'un lien sans cliquer dessus ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Passer la souris dessus et lire en bas à gauche de l'écran"
+        },
+        {
+          "id": "b",
+          "texte": "Cliquer, puis fermer très vite la page"
+        },
+        {
+          "id": "c",
+          "texte": "Regarder la couleur du lien"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "normalisation": [
+          "trim",
+          "minuscules"
+        ],
+        "sel": "ES-S02-Q5",
+        "empreintes": [
+          "451fe5e90d44ad02fcfe366b4b4c563c4e26f12cc4f8f2637e853f707a246184"
+        ]
+      },
+      "explication": "Le survol affiche la vraie destination. Cliquer, même une seconde, peut déjà suffire à charger une page piégée.",
+      "notion": "lien"
+    },
+    {
+      "id": "ES-S02-Q6",
+      "type": "qcm",
+      "enonce": "Lequel de ces messages est le **plus** suspect ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "« Ton match de samedi est décalé à 15 h, voir le site du club. »"
+        },
+        {
+          "id": "b",
+          "texte": "« Ton compte sera supprimé dans 2 h : confirme ton mot de passe ici. »"
+        },
+        {
+          "id": "c",
+          "texte": "« La boutique ouvre jeudi, nouveaux maillots en rayon. »"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "normalisation": [
+          "trim",
+          "minuscules"
+        ],
+        "sel": "ES-S02-Q6",
+        "empreintes": [
+          "fe64a4ee2d20d542fcb4e1cc40957d16f3426fd73737390b3a688cd556e1858d"
+        ]
+      },
+      "explication": "Urgence + demande de mot de passe : les deux signaux les plus forts réunis.",
+      "notion": "signes-phishing"
+    },
+    {
+      "id": "ES-S02-Q7",
+      "type": "reponse_courte",
+      "enonce": "Quel mot anglais désigne l'expéditeur d'un mail ? (un mot)",
+      "validation": {
+        "mode": "empreinte",
+        "normalisation": [
+          "trim",
+          "minuscules",
+          "sans_accents",
+          "espaces_simples"
+        ],
+        "sel": "ES-S02-Q7",
+        "empreintes": [
+          "110ad64221c26cbbf200d3ee965cef9be85c93b7809a312cb1a9a7a3b39a385a"
+        ]
+      },
+      "explication": "*Sender* : celui qui envoie (*to send*). Dans un mail, on regarde l'adresse complète du *sender*, pas seulement le nom affiché.",
+      "notion": "vocabulaire"
+    },
+    {
+      "id": "ES-S02-Q8",
+      "type": "vrai_faux",
+      "enonce": "Le nom affiché de l'expéditeur (« Service Billetterie ») peut être choisi librement par n'importe qui.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "normalisation": [
+          "trim",
+          "minuscules"
+        ],
+        "sel": "ES-S02-Q8",
+        "empreintes": [
+          "55e94848edbddd77cf67c29b21655239fe037fc16da8faa36244f819a4bf8f66"
+        ]
+      },
+      "explication": "Vrai. Seule l'adresse entre `< >` compte, et même elle doit être lue jusqu'au domaine.",
+      "notion": "signes-phishing"
+    },
+    {
+      "id": "ES-S02-Q9",
+      "type": "qcm",
+      "enonce": "Tu as cliqué et tapé ton mot de passe sur un faux site. Que fais-tu **en premier** ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Rien, ce n'est pas grave"
+        },
+        {
+          "id": "b",
+          "texte": "Changer ce mot de passe tout de suite sur le vrai site, et partout où tu l'utilises"
+        },
+        {
+          "id": "c",
+          "texte": "Supprimer le mail pour ne plus y penser"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "normalisation": [
+          "trim",
+          "minuscules"
+        ],
+        "sel": "ES-S02-Q9",
+        "empreintes": [
+          "66b14b661f8d790ca550a33de3eec8a3d769a585e30fabaf9c1a9a3bae486733"
+        ]
+      },
+      "explication": "Changer le mot de passe coupe l'accès au pirate. Ensuite, on prévient un adulte et on active la double authentification si le site la propose.",
+      "notion": "reaction"
+    },
+    {
+      "id": "ES-S02-Q10",
+      "type": "reponse_courte",
+      "enonce": "Domaine de `https://videos.youtube.com.free-skins.io/watch` ? (tape-le exactement)",
+      "validation": {
+        "mode": "empreinte",
+        "normalisation": [
+          "trim",
+          "minuscules",
+          "espaces_simples"
+        ],
+        "sel": "ES-S02-Q10",
+        "empreintes": [
+          "8548a46498be795b3d4d044f934de2d628825d1eec2698dfa67d30634046cd8a"
+        ]
+      },
+      "explication": "`free-skins.io` : les deux derniers morceaux avant le premier `/`. Les « skins gratuits » sont un appât classique dans les jeux vidéo.",
+      "notion": "domaine"
+    },
+    {
+      "id": "ES-S02-Q11",
+      "type": "qcm",
+      "enonce": "Un ami t'envoie sur ton jeu en ligne : « Regarde, des V-Bucks gratuits ! » avec un lien. Le plus probable ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Son compte a été volé et le pirate écrit à tous ses contacts"
+        },
+        {
+          "id": "b",
+          "texte": "Il a trouvé une vraie astuce"
+        },
+        {
+          "id": "c",
+          "texte": "C'est une offre officielle de l'éditeur"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "normalisation": [
+          "trim",
+          "minuscules"
+        ],
+        "sel": "ES-S02-Q11",
+        "empreintes": [
+          "250c4d06a6e88577d240ac71617f0b0989c685b0641785ae626d0ab97cd1a02f"
+        ]
+      },
+      "explication": "Un compte volé sert à piéger les amis, qui font confiance. Préviens ton ami par un autre moyen (SMS, en vrai).",
+      "notion": "signes-phishing"
+    },
+    {
+      "id": "ES-S02-Q12",
+      "type": "vrai_faux",
+      "enonce": "Un vrai service (club, banque, jeu) peut te demander ton mot de passe par mail.",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Vrai"
+        },
+        {
+          "id": "b",
+          "texte": "Faux"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "normalisation": [
+          "trim",
+          "minuscules"
+        ],
+        "sel": "ES-S02-Q12",
+        "empreintes": [
+          "ecaf56477620ae462cb043add796b4f9987d5ae3d6ac44bcfbce572b6e6a8d0b"
+        ]
+      },
+      "explication": "Faux : jamais. Un mot de passe se tape uniquement sur le site que tu as ouvert toi-même.",
+      "notion": "signes-phishing"
+    }
+  ],
+  "journal": {
+    "questions": [
+      "Ce que j'ai fait aujourd'hui",
+      "Les questions ratées : pourquoi la bonne réponse est la bonne (avec mes mots)",
+      "Ce que j'ai appris (une phrase que je pourrais expliquer à papa)"
+    ]
+  },
+  "parent": {
+    "resume": "Quiz de 10 questions sur l'hameçonnage : lecture de domaines, signes d'alerte et bonne réaction si on s'est fait piéger.",
+    "questions_hebdo": [
+      {
+        "question": "Un ami t'envoie un lien pour des skins gratuits. Que fais-tu ?",
+        "reponse_attendue": "Je ne clique pas, je préviens mon ami par un autre moyen : son compte a sans doute été volé.",
+        "signe_d_alerte": "« Je clique pour voir si c'est vrai. »"
+      }
+    ]
+  }
+}

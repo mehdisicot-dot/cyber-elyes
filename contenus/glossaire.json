@@ -1,0 +1,136 @@
+{
+  "type_fichier": "glossaire",
+  "version": 1,
+  "entrees": [
+    {
+      "id": "find",
+      "terme_en": "find",
+      "terme_fr": "trouver (commande find)",
+      "categorie": "commande",
+      "definition": "Commande qui cherche des fichiers dans un dossier et tous ses sous-dossiers, selon des critères (nom, taille, type, propriétaire).",
+      "exemple": "find inhere -type f -size 1033c",
+      "module": "M3",
+      "seance": "M3-S09",
+      "voir_aussi": [
+        "file",
+        "grep"
+      ]
+    },
+    {
+      "id": "file",
+      "terme_en": "file",
+      "terme_fr": "fichier (commande file)",
+      "categorie": "commande",
+      "definition": "Commande qui dit ce que contient vraiment un fichier (texte, image, archive, données), quel que soit son nom.",
+      "exemple": "file ./* shows which file is ASCII text.",
+      "module": "M3",
+      "seance": "M3-S09"
+    },
+    {
+      "id": "byte",
+      "terme_en": "byte",
+      "terme_fr": "octet",
+      "categorie": "notion",
+      "definition": "Unité de taille d'un fichier : un octet, c'est 8 bits, assez pour stocker une lettre.",
+      "exemple": "The file is 1033 bytes in size.",
+      "module": "M3",
+      "seance": "M3-S09"
+    },
+    {
+      "id": "human-readable",
+      "terme_en": "human-readable",
+      "terme_fr": "lisible par un humain",
+      "categorie": "notion",
+      "definition": "Se dit d'un fichier qui contient du texte qu'on peut lire, par opposition aux données binaires.",
+      "exemple": "The password is stored in the only human-readable file.",
+      "module": "M3",
+      "seance": "M3-S09"
+    },
+    {
+      "id": "executable",
+      "terme_en": "executable",
+      "terme_fr": "exécutable",
+      "categorie": "notion",
+      "definition": "Fichier que le système a le droit de lancer comme un programme (droit x).",
+      "exemple": "find . ! -executable lists files that cannot be run.",
+      "module": "M3",
+      "seance": "M3-S09",
+      "voir_aussi": [
+        "chmod"
+      ]
+    },
+    {
+      "id": "directory",
+      "terme_en": "directory",
+      "terme_fr": "dossier, répertoire",
+      "categorie": "notion",
+      "definition": "Un dossier qui contient des fichiers et d'autres dossiers.",
+      "exemple": "cd changes the current directory.",
+      "module": "M3",
+      "seance": "M3-S02"
+    },
+    {
+      "id": "phishing",
+      "terme_en": "phishing",
+      "terme_fr": "hameçonnage",
+      "categorie": "notion",
+      "definition": "Faux message qui imite un vrai (club, banque, jeu) pour te faire cliquer et taper tes identifiants sur un faux site.",
+      "exemple": "This email is a phishing attempt: don't click the link.",
+      "module": "ES",
+      "seance": "ES-S01",
+      "voir_aussi": [
+        "domain",
+        "link"
+      ]
+    },
+    {
+      "id": "domain",
+      "terme_en": "domain",
+      "terme_fr": "domaine",
+      "categorie": "notion",
+      "definition": "Le nom qui désigne le propriétaire d'un site : les deux derniers morceaux de l'adresse avant le premier /.",
+      "exemple": "The real domain of this link is club-gratuit.org.",
+      "module": "ES",
+      "seance": "ES-S01",
+      "voir_aussi": [
+        "link"
+      ]
+    },
+    {
+      "id": "link",
+      "terme_en": "link",
+      "terme_fr": "lien",
+      "categorie": "notion",
+      "definition": "Texte ou bouton cliquable qui mène vers une adresse web. Le texte affiché peut être différent de la vraie destination.",
+      "exemple": "Hover over the link to see where it really goes.",
+      "module": "ES",
+      "seance": "ES-S01",
+      "voir_aussi": [
+        "domain"
+      ]
+    },
+    {
+      "id": "sender",
+      "terme_en": "sender",
+      "terme_fr": "expéditeur",
+      "categorie": "notion",
+      "definition": "Celui qui envoie un message. Dans un mail, seule l'adresse complète compte, pas le nom affiché.",
+      "exemple": "Check the sender's address, not just the name.",
+      "module": "ES",
+      "seance": "ES-S01",
+      "voir_aussi": [
+        "phishing"
+      ]
+    },
+    {
+      "id": "password",
+      "terme_en": "password",
+      "terme_fr": "mot de passe",
+      "categorie": "notion",
+      "definition": "Code secret qui prouve que c'est bien toi. Un vrai service ne le demande jamais par mail.",
+      "exemple": "Never type your password after clicking a link in an email.",
+      "module": "ES",
+      "seance": "ES-S01"
+    }
+  ]
+}

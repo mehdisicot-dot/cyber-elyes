@@ -1,0 +1,412 @@
+{
+  "type_fichier": "seance",
+  "version": 1,
+  "id": "M3-S09",
+  "module": "M3",
+  "numero": 9,
+  "numero_global": 35,
+  "titre": "Chercher sans fouiller : find et file",
+  "type": "pratique",
+  "objectif": "Il trouve un fichier par sa taille et son type avec find et file (Bandit 4 à 6).",
+  "duree_min": 45,
+  "semaine_cible": "2027-01-25",
+  "porte_parent": {
+    "requise": false
+  },
+  "rappel": [
+    {
+      "id": "M3-S09-Q1",
+      "type": "reponse_courte",
+      "enonce": "Quelle commande affiche le manuel de la commande `ls` ?",
+      "validation": {
+        "mode": "empreinte",
+        "sel": "M3-S09-Q1",
+        "normalisation": [
+          "trim",
+          "minuscules",
+          "sans_accents",
+          "espaces_simples"
+        ],
+        "empreintes": [
+          "f9bb2a095347758a6953044180d39e52b3e5280afcaf49858dd5fda36be50bfe"
+        ]
+      },
+      "explication": "`man` suivi du nom de la commande ouvre son manuel (en anglais). On le quitte avec la touche `q`.",
+      "notion": "manuel"
+    },
+    {
+      "id": "M3-S09-Q2",
+      "type": "qcm",
+      "enonce": "Dans un manuel ouvert avec `man`, quelle touche permet de chercher un mot ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "Ctrl + F"
+        },
+        {
+          "id": "b",
+          "texte": "/ (barre oblique)"
+        },
+        {
+          "id": "c",
+          "texte": "F3"
+        },
+        {
+          "id": "d",
+          "texte": "?? (deux points d'interrogation)"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "sel": "M3-S09-Q2",
+        "normalisation": [
+          "trim",
+          "minuscules",
+          "sans_accents",
+          "espaces_simples"
+        ],
+        "empreintes": [
+          "3b36d913d2abb692cf9890bcca270f190f81df7905cf98164f9d94b31e1cb18a"
+        ]
+      },
+      "explication": "La barre oblique `/` lance une recherche dans la page : tape `/size` puis Entrée, et `n` pour aller au résultat suivant.",
+      "notion": "manuel"
+    }
+  ],
+  "notion": {
+    "duree_min": 5,
+    "blocs": [
+      {
+        "type": "texte",
+        "markdown": "Imagine que tu cherches ton maillot dans une chambre en bazar. Tu peux tout retourner, objet par objet : c'est ce que tu fais avec `ls` et `cd`. Ou tu peux dire : « donne-moi tous les vêtements bleus, taille M ». C'est exactement ce que fait [[find]] : il fouille un dossier **et tous ses sous-dossiers** à ta place, selon des critères."
+      },
+      {
+        "type": "commande",
+        "code": "find inhere -type f -size 1033c",
+        "explication": "Cherche dans le dossier inhere (et dessous) les fichiers ordinaires (-type f) qui font exactement 1033 octets (-size 1033c)."
+      },
+      {
+        "type": "encadre",
+        "style": "attention",
+        "markdown": "Le piège classique : dans `-size 1033c`, le **c** veut dire octets ([[byte]]s). Sans lettre, `find` compte en blocs de 512 octets, et ne trouve rien."
+      },
+      {
+        "type": "commande",
+        "code": "find . ! -executable",
+        "explication": "Le point d'exclamation inverse un critère : ici, les fichiers qui ne sont PAS exécutables."
+      },
+      {
+        "type": "commande",
+        "code": "file ./*",
+        "explication": "file dit ce que contient vraiment chaque fichier, quel que soit son nom : texte lisible (ASCII text) ou données binaires (data)."
+      },
+      {
+        "type": "encadre",
+        "style": "anglais",
+        "markdown": "Dans les consignes de Bandit, *[[human-readable]]* veut dire « lisible par un humain » : c'est ce que `file` appelle *ASCII text*."
+      }
+    ],
+    "question_comprehension": {
+      "id": "M3-S09-Q3",
+      "type": "qcm",
+      "enonce": "Tu veux trouver tous les fichiers de exactement 200 octets dans ton dossier personnel. Quelle commande ?",
+      "choix": [
+        {
+          "id": "a",
+          "texte": "find ~ -size 200"
+        },
+        {
+          "id": "b",
+          "texte": "ls -size 200c ~"
+        },
+        {
+          "id": "c",
+          "texte": "find ~ -type f -size 200c"
+        },
+        {
+          "id": "d",
+          "texte": "file ~ 200"
+        }
+      ],
+      "validation": {
+        "mode": "qcm",
+        "sel": "M3-S09-Q3",
+        "normalisation": [
+          "trim",
+          "minuscules",
+          "sans_accents",
+          "espaces_simples"
+        ],
+        "empreintes": [
+          "3d90af6cfd1fc2a4587b43f07a8f8a7d357b266f1e65be7f63f72f12b5934af9"
+        ]
+      },
+      "explication": "`~` désigne ton dossier personnel, `-type f` garde les fichiers, et `200c` compte en octets.",
+      "notion": "find"
+    },
+    "mots_glossaire": [
+      "find",
+      "file",
+      "byte",
+      "human-readable",
+      "executable",
+      "directory"
+    ]
+  },
+  "pratique": {
+    "duree_min": 30,
+    "exercices": [
+      {
+        "id": "M3-S09-E1",
+        "titre": "Le vestiaire en bazar",
+        "consigne": "Télécharge l'archive du vestiaire, puis dans ton terminal Ubuntu :\n\n1. Décompresse-la avec `tar xzf vestiaire.tar.gz`.\n2. Le dossier `vestiaire` contient 40 fichiers rangés dans des sous-dossiers. Un seul fait **exactement 777 octets**.\n3. Trouve-le avec `find`, affiche son contenu et recopie le drapeau `FLAG{...}`.\n\nNote dans ton journal chaque commande essayée, même celles qui ne marchent pas.",
+        "plateforme": null,
+        "ressources": [
+          {
+            "nom": "Archive du vestiaire",
+            "fichier": "M3-S09/vestiaire.tar.gz",
+            "description": "40 fichiers de tailles et types variés, générés par le script ressources/M3-S09/fabriquer-vestiaire.sh."
+          }
+        ],
+        "difficulte": 1,
+        "duree_estimee_min": 10,
+        "validation": {
+          "mode": "empreinte",
+          "sel": "M3-S09-E1",
+          "normalisation": [
+            "trim",
+            "minuscules"
+          ],
+          "empreintes": [
+            "659492849e945da1c34fbdb93b6f057a0f33f05ef71f2895e1b8be6404ce2720"
+          ]
+        },
+        "indices": [
+          {
+            "palier": 1,
+            "delai_min": 15,
+            "conditions": {
+              "essais": 2,
+              "recherches": 0,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "Relis l'encadré « attention » de la notion : quelle lettre faut-il après le nombre ?"
+          },
+          {
+            "palier": 2,
+            "delai_min": 25,
+            "conditions": {
+              "essais": 3,
+              "recherches": 1,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "La méthode : place-toi dans le dossier qui contient `vestiaire`, puis demande à `find` les fichiers ordinaires de 777 octets. Une fois le chemin trouvé, affiche le fichier avec `cat` suivi de ce chemin."
+          },
+          {
+            "palier": 3,
+            "delai_min": 40,
+            "conditions": {
+              "essais": 3,
+              "recherches": 2,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "Solution guidée :\n\n1. `ls` : tu dois voir `vestiaire`.\n2. `find vestiaire -type f -size 777c` : une seule ligne s'affiche, par exemple `vestiaire/sacs/bleu/chaussette-12.txt`.\n3. `cat` suivi de ce chemin affiche le drapeau.\n\nPourquoi ça marche : `find` descend dans tous les sous-dossiers, `-type f` écarte les dossiers, `777c` compte en octets.",
+            "reexplication_requise": true
+          }
+        ],
+        "rappel_legal": "Cet exercice se fait sur des fichiers à toi, dans ton propre Ubuntu : aucune autorisation nécessaire.",
+        "variante": "ZL-021-E1"
+      },
+      {
+        "id": "M3-S09-E2",
+        "titre": "Bandit 4 → 5 : le seul fichier lisible",
+        "consigne": "Connecte-toi au niveau 4 de Bandit avec le mot de passe trouvé au niveau précédent. Dans le dossier `inhere`, plusieurs fichiers portent des noms qui commencent par un tiret. Un seul est *human-readable* : il contient le mot de passe du niveau 5.\n\nQuand tu as réussi à te connecter au niveau 5, coche « J'ai réussi » et réponds à la question de contrôle.",
+        "plateforme": {
+          "nom": "OverTheWire Bandit",
+          "url": "https://overthewire.org/wargames/bandit/bandit5.html",
+          "niveau": "bandit4 → bandit5"
+        },
+        "difficulte": 1,
+        "duree_estimee_min": 10,
+        "validation": {
+          "mode": "declaratif",
+          "question_controle": {
+            "id": "M3-S09-Q4",
+            "type": "qcm",
+            "enonce": "Quelle commande t'a permis de repérer le fichier lisible parmi les autres ?",
+            "choix": [
+              {
+                "id": "a",
+                "texte": "file ./*"
+              },
+              {
+                "id": "b",
+                "texte": "cat *"
+              },
+              {
+                "id": "c",
+                "texte": "ls -l"
+              },
+              {
+                "id": "d",
+                "texte": "grep -r texte"
+              }
+            ],
+            "validation": {
+              "mode": "qcm",
+              "sel": "M3-S09-Q4",
+              "normalisation": [
+                "trim",
+                "minuscules",
+                "sans_accents",
+                "espaces_simples"
+              ],
+              "empreintes": [
+                "a81269f8340c3801712084ffcbd6bc4cde6fe78ba20e1dc79cbd3452949af3d9"
+              ]
+            },
+            "explication": "`file` lit le début de chaque fichier et dit s'il s'agit de texte (ASCII text) ou de données. `./` devant le nom évite que le tiret soit pris pour une option.",
+            "notion": "file"
+          }
+        },
+        "indices": [
+          {
+            "palier": 1,
+            "delai_min": 15,
+            "conditions": {
+              "essais": 2,
+              "recherches": 0,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "Ouvrir les fichiers un par un marche, mais c'est long et certains vont « casser » l'affichage. Une commande vue dans la notion du jour dit ce que contient un fichier sans l'ouvrir."
+          },
+          {
+            "palier": 2,
+            "delai_min": 25,
+            "conditions": {
+              "essais": 3,
+              "recherches": 1,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "Les noms commencent par `-` : souviens-toi du niveau 1, il faut écrire `./` devant. Lance `file` sur tous les fichiers du dossier d'un coup, puis cherche celui qui n'est pas `data`."
+          },
+          {
+            "palier": 3,
+            "delai_min": 40,
+            "conditions": {
+              "essais": 3,
+              "recherches": 2,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "Solution guidée : `cd inhere`, puis `file ./*`. Une ligne dit `ASCII text` : c'est le bon fichier. Affiche-le avec `cat ./-file07` (le numéro peut différer). Si l'affichage se brouille, tape `reset`.",
+            "reexplication_requise": true
+          }
+        ],
+        "rappel_legal": "OverTheWire est un terrain d'entraînement : se connecter à ses serveurs est autorisé et même demandé. Les mêmes commandes sur une machine qui n'est pas à toi seraient un délit."
+      },
+      {
+        "id": "M3-S09-E3",
+        "titre": "Bandit 5 → 6 : trois critères à la fois",
+        "consigne": "Au niveau 5, le mot de passe est caché quelque part sous `inhere`, dans un fichier qui a trois propriétés : *human-readable*, *1033 bytes in size*, *not executable*. Il y a des dizaines de fichiers : ouvre-les un par un et tu y passeras la soirée. Combine les critères de `find`.",
+        "plateforme": {
+          "nom": "OverTheWire Bandit",
+          "url": "https://overthewire.org/wargames/bandit/bandit6.html",
+          "niveau": "bandit5 → bandit6"
+        },
+        "difficulte": 2,
+        "duree_estimee_min": 15,
+        "validation": {
+          "mode": "declaratif",
+          "question_controle": {
+            "id": "M3-S09-Q5",
+            "type": "reponse_courte",
+            "enonce": "Dans `-size 1033c`, que veut dire la lettre c ? (un mot)",
+            "validation": {
+              "mode": "empreinte",
+              "sel": "M3-S09-Q5",
+              "normalisation": [
+                "trim",
+                "minuscules",
+                "sans_accents",
+                "espaces_simples"
+              ],
+              "empreintes": [
+                "140344d3a76c0a926f48bc345de0262a14512674b796d2d2560e3a9e4a71c968",
+                "fadf9aa51bef69cbe9b58cd2d086befed9541a7f3b0e3d50fb26df864b7a8a24",
+                "ec3b42b366ca6e9352f8df43896232900469255dcf2e8504c76570c6b2632706",
+                "fc80a189c88a293a74bdc9a4089e5b1bb8bde939691c91d8aaba97b1c152f84f"
+              ]
+            },
+            "explication": "Le `c` fait compter `find` en octets (bytes). Sans lui, il compte en blocs de 512 octets.",
+            "notion": "find"
+          }
+        },
+        "indices": [
+          {
+            "palier": 1,
+            "delai_min": 15,
+            "conditions": {
+              "essais": 2,
+              "recherches": 0,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "La consigne donne trois critères. Pour chacun, il existe une option de `find`. Cherche dans `man find` avec la touche `/`."
+          },
+          {
+            "palier": 2,
+            "delai_min": 25,
+            "conditions": {
+              "essais": 3,
+              "recherches": 1,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "La méthode : une seule commande `find` avec trois morceaux : la taille en octets, « pas exécutable » (avec `!`), et le type fichier. Vérifie ensuite avec `file` que le résultat est bien lisible."
+          },
+          {
+            "palier": 3,
+            "delai_min": 40,
+            "conditions": {
+              "essais": 3,
+              "recherches": 2,
+              "anglais": true,
+              "caracteres_min": 20
+            },
+            "markdown": "Solution guidée : `find inhere -type f -size 1033c ! -executable`. Une seule ligne sort. Affiche-la avec `cat` suivi du chemin. Le critère « lisible » se vérifie avec `file` si plusieurs fichiers sortaient.",
+            "reexplication_requise": true
+          }
+        ]
+      }
+    ]
+  },
+  "journal": {
+    "questions": [
+      "Ce que j'ai fait aujourd'hui",
+      "Où j'ai bloqué, et ce que j'ai essayé",
+      "Ce que j'ai appris (une phrase que je pourrais expliquer à papa)"
+    ]
+  },
+  "parent": {
+    "resume": "Elyes a appris à faire chercher l'ordinateur à sa place : la commande find trouve des fichiers selon leur taille ou leur type, la commande file dit ce qu'ils contiennent.",
+    "questions_hebdo": [
+      {
+        "question": "Explique-moi ce que fait find ~ -name \"*.txt\".",
+        "reponse_attendue": "Elle cherche, dans mon dossier personnel et tous ses sous-dossiers, les fichiers dont le nom finit par .txt.",
+        "relance": "Et si j'enlève le ~ ?",
+        "signe_d_alerte": "Il confond find (chercher des fichiers) et grep (chercher du texte dans un fichier) : normal à ce stade, la différence arrive deux séances plus tard."
+      },
+      {
+        "question": "Pourquoi as-tu écrit ./ devant les noms de fichiers au niveau 4 ?",
+        "reponse_attendue": "Parce que les noms commencent par un tiret, et sans ./ la commande croit que c'est une option.",
+        "signe_d_alerte": "« Je ne sais pas, c'était dans l'indice » : demandez-lui de relire sa note de journal."
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type_fichier": "module",
+  "version": 1,
+  "id": "ES",
+  "titre": "Séances d'essai : l'hameçonnage",
+  "annee": 1,
+  "objectif_mesurable": "Il repère seul un faux mail parmi trois, lit le vrai domaine d'un lien et justifie son choix à l'oral.",
+  "prerequis": [],
+  "dates_cibles": {
+    "debut": "2026-12-07",
+    "fin": "2026-12-20"
+  },
+  "seances": [
+    "ES-S01",
+    "ES-S02",
+    "ES-S03",
+    "ES-S04"
+  ],
+  "mission": "ES-S03",
+  "palier3_desactive": false,
+  "badges": [],
+  "habillage_foot": {
+    "nom_journee": "Match amical"
+  }
+}

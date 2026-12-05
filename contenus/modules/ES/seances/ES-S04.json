@@ -1,0 +1,78 @@
+{
+  "type_fichier": "seance",
+  "version": 1,
+  "id": "ES-S04",
+  "module": "ES",
+  "numero": 4,
+  "numero_global": 4,
+  "titre": "Restitution d'essai : explique ta mission",
+  "type": "restitution",
+  "objectif": "Il présente sa méthode en 5 minutes sans écran, répond à 3 questions, puis commence son premier write-up.",
+  "duree_min": 45,
+  "semaine_cible": "2026-12-14",
+  "porte_parent": {
+    "requise": true,
+    "raison": "Restitution orale : votre présence est nécessaire pendant 25 minutes.",
+    "a_preparer": "Rien de technique : installez-vous à côté d'Elyes avec le code parent. L'application vous affichera les questions, les réponses attendues et la grille."
+  },
+  "rappel": [],
+  "pratique": {
+    "duree_min": 20,
+    "exercices": [
+      {
+        "id": "ES-S04-E1",
+        "titre": "Mon premier write-up",
+        "consigne": "Un *write-up*, c'est le compte rendu d'un défi, comme ceux que publient les joueurs de CTF. Rédige celui de l'épreuve 1 de ta mission, avec ces quatre parties :\n\n1. **L'énoncé** : le défi en une phrase.\n2. **Mes essais** : ce que j'ai tenté, y compris ce qui a raté, et pourquoi ça a raté.\n3. **La solution** : les étapes qui ont marché.\n4. **Ce que j'ai appris** : une phrase.\n\nTu peux recopier tes notes de journal, c'est fait pour ça.",
+        "plateforme": null,
+        "difficulte": 2,
+        "duree_estimee_min": 20,
+        "validation": {
+          "mode": "parent",
+          "nature": "write_up",
+          "consigne_parent": "Validez si les 4 parties sont présentes et si les essais ratés figurent avec une explication. Un write-up qui ne contient que la solution est à refaire."
+        },
+        "indices": []
+      }
+    ]
+  },
+  "restitution": {
+    "consigne_eleve": "Prépare 3 points-clés sur ta mission (5 minutes). Ensuite, ferme l'écran ou retourne-toi : tu présentes ta méthode à l'oral pendant 5 minutes, sans lire. Ton superviseur te pose ensuite 3 questions.",
+    "questions": [
+      {
+        "question": "Comment lis-tu le vrai propriétaire d'une adresse web ?",
+        "reponse_attendue": "On enlève https://, on coupe au premier /, et on garde les deux derniers morceaux séparés par des points.",
+        "relance": "Applique-le à https://paypal.com.verif-compte.net/login.",
+        "signe_d_alerte": "Il répond paypal.com : il lit de gauche à droite."
+      },
+      {
+        "question": "Le faux mail avait le bon nom d'expéditeur, « Olympique Forez ». Pourquoi ça ne suffit pas ?",
+        "reponse_attendue": "Le nom affiché peut être choisi par n'importe qui ; seule l'adresse entre < > et son domaine comptent.",
+        "signe_d_alerte": "Il pense que le nom affiché est vérifié."
+      },
+      {
+        "question": "Si demain tu cliques par erreur et tapes ton mot de passe, que fais-tu ?",
+        "reponse_attendue": "Je change tout de suite le mot de passe sur le vrai site (et partout où je l'utilise), puis je te préviens.",
+        "relance": "Et s'il te demande aussi un code reçu par SMS ?",
+        "signe_d_alerte": "« Je ne dis rien » ou « je supprime le mail »."
+      }
+    ],
+    "grille": "D1"
+  },
+  "journal": {
+    "questions": [
+      "Ce que j'ai fait aujourd'hui",
+      "La question où j'ai hésité, et ce que j'aurais dû répondre",
+      "Ce que j'ai appris (une phrase que je pourrais expliquer à papa)"
+    ]
+  },
+  "parent": {
+    "resume": "Restitution orale de la mission d'essai, notée avec la grille D1, puis premier write-up.",
+    "questions_hebdo": [
+      {
+        "question": "Qu'est-ce qu'un write-up, et à quoi ça sert ?",
+        "reponse_attendue": "Le compte rendu d'un défi : l'énoncé, les essais ratés, la solution et ce qu'on a appris. Ça sert à retenir et à montrer sa méthode.",
+        "signe_d_alerte": "Il pense que c'est juste écrire la réponse."
+      }
+    ]
+  }
+}

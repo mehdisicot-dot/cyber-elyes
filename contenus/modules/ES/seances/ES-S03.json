@@ -1,0 +1,141 @@
+{
+  "type_fichier": "seance",
+  "version": 1,
+  "id": "ES-S03",
+  "module": "ES",
+  "numero": 3,
+  "numero_global": 3,
+  "titre": "Mission d'essai : la boîte de réception piégée",
+  "type": "mission",
+  "objectif": "Seul, il trouve le faux mail parmi trois, lit son vrai domaine et justifie son choix par trois indices.",
+  "duree_min": 45,
+  "semaine_cible": "2026-12-14",
+  "porte_parent": {
+    "requise": false
+  },
+  "rappel": [],
+  "pratique": {
+    "duree_min": 35,
+    "exercices": [
+      {
+        "id": "ES-S03-E1",
+        "titre": "Épreuve 1 : lequel est faux ?",
+        "consigne": "Trois mails sont arrivés le même soir. Un seul est un piège.\n\n```\nMAIL A\nDe : Olympique Forez <newsletter@olympique-forez.fr>\nObjet : Le programme des matchs de janvier\nRetrouve le calendrier sur notre site : https://www.olympique-forez.fr/calendrier\n\nMAIL B\nDe : Olympique Forez <securite@olympique-forez.fr-alerte.com>\nObjet : URGENT : activité suspecte sur ton compte\nTon compte sera bloqué ce soir à minuit. Reconnecte-toi :\nhttps://olympique-forez.fr-alerte.com/verification\n\nMAIL C\nDe : Boutique Olympique Forez <boutique@olympique-forez.fr>\nObjet : Les nouveaux maillots sont arrivés\nVoir la collection : https://boutique.olympique-forez.fr/maillots-2027\n```\n\n**Tape la lettre du faux mail** (A, B ou C).",
+        "plateforme": null,
+        "difficulte": 1,
+        "duree_estimee_min": 8,
+        "validation": {
+          "mode": "empreinte",
+          "normalisation": [
+            "trim",
+            "minuscules"
+          ],
+          "sel": "ES-S03-E1",
+          "empreintes": [
+            "3b5b284ddd9e6e23ba80877ee2a64434c043518990e450f3fcd95c8ca5beec9e",
+            "5c57a5dec1dff14cc7c0e0ddd513ca76cf21a00af053051afc2c5b070eae5e03"
+          ]
+        },
+        "indices": [
+          {
+            "palier": 1,
+            "delai_min": 15,
+            "conditions": {
+              "essais": 2,
+              "recherches": 0,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "Pour chaque mail, lis le domaine de l'adresse de l'expéditeur, celle entre `< >`, avec la méthode de la droite vers la gauche."
+          },
+          {
+            "palier": 2,
+            "delai_min": 30,
+            "conditions": {
+              "essais": 3,
+              "recherches": 1,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "La méthode : écris les trois domaines d'expéditeur côte à côte. Deux sont identiques. Celui qui est différent, avec en plus de l'urgence, est le piège."
+          }
+        ]
+      },
+      {
+        "id": "ES-S03-E2",
+        "titre": "Épreuve 2 : à qui appartient le piège ?",
+        "consigne": "Dans le faux mail, quel est le **vrai domaine** du lien de vérification ? Tape-le exactement, sans `https://` ni `/`.",
+        "plateforme": null,
+        "difficulte": 1,
+        "duree_estimee_min": 6,
+        "validation": {
+          "mode": "empreinte",
+          "normalisation": [
+            "trim",
+            "minuscules",
+            "espaces_simples"
+          ],
+          "sel": "ES-S03-E2",
+          "empreintes": [
+            "5c4a97aec9be40958d23009120dadbd14becf6af3b11a6dde7afec8f65f727e1"
+          ]
+        },
+        "indices": [
+          {
+            "palier": 1,
+            "delai_min": 15,
+            "conditions": {
+              "essais": 2,
+              "recherches": 0,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "Attention au piège dans le piège : le tiret. `fr-alerte` est un seul morceau."
+          },
+          {
+            "palier": 2,
+            "delai_min": 30,
+            "conditions": {
+              "essais": 3,
+              "recherches": 1,
+              "anglais": false,
+              "caracteres_min": 20
+            },
+            "markdown": "La méthode : coupe au premier `/`, puis découpe le reste **uniquement aux points**. Garde les deux derniers morceaux."
+          }
+        ]
+      },
+      {
+        "id": "ES-S03-E3",
+        "titre": "Épreuve 3 : prouve-le",
+        "consigne": "Écris trois indices précis qui prouvent que ce mail est un piège. Pour chacun : **ce que tu as vu**, et **pourquoi c'est suspect**.\n\nCette réponse sera lue et validée par ton superviseur.",
+        "plateforme": null,
+        "difficulte": 2,
+        "duree_estimee_min": 12,
+        "validation": {
+          "mode": "parent",
+          "nature": "exercice_ouvert",
+          "consigne_parent": "Validez si Elyes cite au moins 3 indices justifiés parmi : le domaine de l'expéditeur (olympique-forez.fr-alerte.com n'est pas le club), le domaine du lien (fr-alerte.com), l'urgence (« bloqué ce soir à minuit »), le ton alarmiste (« URGENT »), la demande de reconnexion. « Il y a des fautes » ne compte pas."
+        },
+        "indices": []
+      }
+    ]
+  },
+  "journal": {
+    "questions": [
+      "Ce que j'ai fait aujourd'hui",
+      "Où j'ai bloqué, et ce que j'ai essayé",
+      "Ce que j'ai appris (une phrase que je pourrais expliquer à papa)"
+    ]
+  },
+  "parent": {
+    "resume": "Mission d'essai : Elyes a trié trois mails, trouvé le faux et justifié son choix par écrit. La note finale (grille D1) se donne à la restitution.",
+    "questions_hebdo": [
+      {
+        "question": "Comment as-tu repéré le faux mail ?",
+        "reponse_attendue": "Le domaine de l'expéditeur n'est pas celui du club (fr-alerte.com au lieu de olympique-forez.fr), et il y a de l'urgence.",
+        "signe_d_alerte": "« Au feeling » ou « parce que c'était écrit URGENT » seulement."
+      }
+    ]
+  }
+}

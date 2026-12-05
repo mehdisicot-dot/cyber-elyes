@@ -1,0 +1,121 @@
+{
+  "type_fichier": "zone_libre",
+  "version": 1,
+  "defis": [
+    {
+      "id": "ZL-001-E1",
+      "titre": "Le message du vestiaire",
+      "consigne": "L'entraîneur a laissé un message codé dans le vestiaire. Chaque lettre a été **décalée de 3 rangs** dans l'alphabet (A devient D, B devient E, etc.) :\n\n```\nEXW HQ ILQ GH PDWFK\n```\n\nCe code a plus de 2 000 ans : Jules César l'utilisait pour ses messages militaires. Décode le message et tape-le en entier.",
+      "plateforme": null,
+      "difficulte": 1,
+      "duree_estimee_min": 10,
+      "validation": {
+        "mode": "empreinte",
+        "normalisation": [
+          "trim",
+          "minuscules",
+          "sans_accents",
+          "espaces_simples"
+        ],
+        "sel": "ZL-001-E1",
+        "empreintes": [
+          "65a2a71dfeca91a1a73d37c61698b9fd843b0652b5f5f8c10a4538f41d4bb545"
+        ]
+      },
+      "indices": [
+        {
+          "palier": 1,
+          "delai_min": 15,
+          "conditions": {
+            "essais": 2,
+            "recherches": 0,
+            "anglais": false,
+            "caracteres_min": 20
+          },
+          "markdown": "Pour décoder, il faut faire le chemin inverse : reculer de 3 rangs."
+        },
+        {
+          "palier": 2,
+          "delai_min": 25,
+          "conditions": {
+            "essais": 3,
+            "recherches": 1,
+            "anglais": false,
+            "caracteres_min": 20
+          },
+          "markdown": "Écris l'alphabet sur une ligne. Sous chaque lettre, écris celle qui est 3 rangs avant. E donne B, X donne U, W donne T : le premier mot est BUT."
+        },
+        {
+          "palier": 3,
+          "delai_min": 40,
+          "conditions": {
+            "essais": 3,
+            "recherches": 2,
+            "anglais": false,
+            "caracteres_min": 20
+          },
+          "markdown": "Solution : EXW → BUT, HQ → EN, ILQ → FIN, GH → DE, PDWFK → MATCH. Le message est « BUT EN FIN DE MATCH ».",
+          "reexplication_requise": true
+        }
+      ],
+      "accessible_apres": "ES-S01"
+    },
+    {
+      "id": "ZL-002-E1",
+      "titre": "Variante : le lien du mercato",
+      "consigne": "Un mail promet un transfert exclusif : « Découvre la vidéo avant tout le monde : `https://rmc.sport.fr.transfert-exclu.live/video?id=9` ».\n\nQuel est le vrai domaine ? Tape-le exactement.",
+      "plateforme": null,
+      "difficulte": 1,
+      "duree_estimee_min": 5,
+      "validation": {
+        "mode": "empreinte",
+        "normalisation": [
+          "trim",
+          "minuscules",
+          "espaces_simples"
+        ],
+        "sel": "ZL-002-E1",
+        "empreintes": [
+          "1b02d0b3b937858c8ac0e5baf05258d1596adebae669ffdb21a35b9ba1e182fa"
+        ]
+      },
+      "indices": [
+        {
+          "palier": 1,
+          "delai_min": 15,
+          "conditions": {
+            "essais": 2,
+            "recherches": 0,
+            "anglais": false,
+            "caracteres_min": 20
+          },
+          "markdown": "Même méthode que le faux mail du club : de droite à gauche, à partir du premier `/`. Le `?` arrive après, il ne compte pas."
+        },
+        {
+          "palier": 2,
+          "delai_min": 25,
+          "conditions": {
+            "essais": 3,
+            "recherches": 1,
+            "anglais": false,
+            "caracteres_min": 20
+          },
+          "markdown": "Coupe au premier `/` après `https://`, puis garde les deux derniers morceaux séparés par des points."
+        },
+        {
+          "palier": 3,
+          "delai_min": 40,
+          "conditions": {
+            "essais": 3,
+            "recherches": 2,
+            "anglais": false,
+            "caracteres_min": 20
+          },
+          "markdown": "Solution : `rmc.sport.fr.transfert-exclu.live` → les deux derniers morceaux : `transfert-exclu.live`.",
+          "reexplication_requise": true
+        }
+      ],
+      "accessible_apres": "ES-S01"
+    }
+  ]
+}

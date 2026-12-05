@@ -1,0 +1,40 @@
+{
+  "type_fichier": "index",
+  "version": 1,
+  "mis_a_jour": "2026-12-04",
+  "regles": "regles-du-jeu.json",
+  "parcours": {
+    "reel": {
+      "programme": "programme-annee-1.json",
+      "planning": "planning-annee-1.csv",
+      "glossaire": "glossaire.json",
+      "zone_libre": "zone-libre.json",
+      "modules": [
+        "modules/M3/module.json"
+      ],
+      "seances": [
+        "modules/M3/seances/M3-S09.json"
+      ]
+    },
+    "essai": {
+      "programme": "programme-annee-1.json",
+      "planning": "planning-annee-1.csv",
+      "glossaire": "glossaire.json",
+      "zone_libre": "zone-libre-essai.json",
+      "modules": [
+        "modules/ES/module.json",
+        "modules/M3/module.json"
+      ],
+      "seances": [
+        "modules/ES/seances/ES-S01.json",
+        "modules/ES/seances/ES-S02.json",
+        "modules/ES/seances/ES-S03.json",
+        "modules/ES/seances/ES-S04.json",
+        "modules/M3/seances/M3-S09.json"
+      ]
+    }
+  },
+  "essai_inclut": [
+    "M3-S09"
+  ]
+}

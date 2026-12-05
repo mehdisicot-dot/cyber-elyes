@@ -1,0 +1,45 @@
+{
+  "type_fichier": "module",
+  "version": 1,
+  "id": "M3",
+  "titre": "Ligne de commande Linux (1)",
+  "annee": 1,
+  "objectif_mesurable": "Il atteint le niveau 15 d'OverTheWire Bandit, navigue, cherche et modifie des fichiers sans souris, et explique les droits d'un fichier (lecture, écriture, exécution).",
+  "prerequis": [
+    "M2"
+  ],
+  "dates_cibles": {
+    "debut": "2027-01-18",
+    "fin": "2027-02-14"
+  },
+  "seances": [
+    "M3-S01",
+    "M3-S02",
+    "M3-S03",
+    "M3-S04",
+    "M3-S05",
+    "M3-S06",
+    "M3-S07",
+    "M3-S08",
+    "M3-S09",
+    "M3-S10",
+    "M3-S11",
+    "M3-S12",
+    "M3-S13",
+    "M3-S14",
+    "M3-S15",
+    "M3-S16",
+    "M3-S17",
+    "M3-S18",
+    "M3-S19",
+    "M3-S20"
+  ],
+  "mission": "M3-S19",
+  "palier3_desactive": false,
+  "badges": [
+    "bandit-15"
+  ],
+  "habillage_foot": {
+    "nom_journee": "J4 : le terminal"
+  }
+}

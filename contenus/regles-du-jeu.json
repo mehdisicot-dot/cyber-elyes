@@ -1,0 +1,355 @@
+{
+  "type_fichier": "regles",
+  "version": 1,
+  "bareme": {
+    "seance_complete": 10,
+    "exercice_sans_indice": 15,
+    "exercice_palier_1_ou_2": 10,
+    "exercice_palier_3_reexplique": 5,
+    "bonus_perseverance": 5,
+    "revision_espacee": 1,
+    "revision_espacee_max_par_seance": 5,
+    "quiz_80": 10,
+    "semaine_bouclee": 20,
+    "write_up": 20,
+    "restitution": 20,
+    "mission_module": 50,
+    "defi_zone_libre": 10
+  },
+  "bonus_perseverance": {
+    "chrono_min": 20,
+    "notes_min": 2
+  },
+  "paliers": [
+    {
+      "palier": 1,
+      "delai_min": 15,
+      "essais": 2,
+      "recherches": 0,
+      "anglais": false
+    },
+    {
+      "palier": 2,
+      "delai_min": 25,
+      "essais": 3,
+      "recherches": 1,
+      "anglais": false
+    },
+    {
+      "palier": 3,
+      "delai_min": 40,
+      "essais": 3,
+      "recherches": 2,
+      "anglais_a_partir_de": "M5",
+      "ou_seance_suivante": true,
+      "reexplication_phrases": 3,
+      "variante_sous_jours": 7
+    }
+  ],
+  "missions": {
+    "palier3": false,
+    "palier2_delai_min": 30,
+    "seances_max": 2
+  },
+  "note_valide": {
+    "caracteres_min": 20,
+    "pas_de_repetition": true
+  },
+  "revision_espacee_jours": [
+    3,
+    7,
+    21
+  ],
+  "rythme": {
+    "cours": 5,
+    "vacances": 8,
+    "brevet": 1,
+    "tampon": 0,
+    "pause_suggeree_apres_seances": 2,
+    "pause_min": 10
+  },
+  "alertes_parent": {
+    "jours_sans_seance": 3,
+    "retard_seances": 8,
+    "porte_en_attente_jours": 7
+  },
+  "reglages_parent": {
+    "palier1_delai_min": {
+      "defaut": 15,
+      "min": 5,
+      "max": 30
+    },
+    "palier2_delai_min": {
+      "defaut": 25,
+      "min": 10,
+      "max": 45
+    },
+    "palier3_delai_min": {
+      "defaut": 40,
+      "min": 20,
+      "max": 60
+    },
+    "palier1_essais": {
+      "defaut": 2,
+      "min": 1,
+      "max": 4
+    },
+    "seances_au_dela_porte": {
+      "defaut": 3,
+      "min": 0,
+      "max": 5
+    },
+    "plafond_hebdo_min": {
+      "defaut": null,
+      "brevet": 60,
+      "min": 0,
+      "max": 600
+    },
+    "semaine_allegee": {
+      "defaut": false
+    }
+  },
+  "niveaux": [
+    {
+      "niveau": 1,
+      "points": 0,
+      "neutre": "Curieux",
+      "foot": "Poussin"
+    },
+    {
+      "niveau": 2,
+      "points": 100,
+      "neutre": "Apprenti",
+      "foot": "Benjamin"
+    },
+    {
+      "niveau": 3,
+      "points": 250,
+      "neutre": "Explorateur",
+      "foot": "Minime"
+    },
+    {
+      "niveau": 4,
+      "points": 450,
+      "neutre": "Bidouilleur",
+      "foot": "Cadet"
+    },
+    {
+      "niveau": 5,
+      "points": 700,
+      "neutre": "Opérateur",
+      "foot": "Espoir"
+    },
+    {
+      "niveau": 6,
+      "points": 1000,
+      "neutre": "Enquêteur",
+      "foot": "Remplaçant"
+    },
+    {
+      "niveau": 7,
+      "points": 1400,
+      "neutre": "Analyste",
+      "foot": "Titulaire"
+    },
+    {
+      "niveau": 8,
+      "points": 1900,
+      "neutre": "Défenseur",
+      "foot": "Cadre de l'équipe"
+    },
+    {
+      "niveau": 9,
+      "points": 2500,
+      "neutre": "Traqueur",
+      "foot": "Capitaine"
+    },
+    {
+      "niveau": 10,
+      "points": 3200,
+      "neutre": "Expert junior",
+      "foot": "International"
+    },
+    {
+      "niveau": 11,
+      "points": 4100,
+      "neutre": "Gardien",
+      "foot": "Champion"
+    },
+    {
+      "niveau": 12,
+      "points": 5200,
+      "neutre": "Maître de l'année 1",
+      "foot": "Ballon d'or"
+    }
+  ],
+  "badges": [
+    {
+      "id": "premier-pas",
+      "neutre": "Premier pas",
+      "foot": "Coup d'envoi",
+      "condition": "premiere_seance_complete"
+    },
+    {
+      "id": "juriste",
+      "neutre": "Juriste",
+      "foot": "Arbitre",
+      "condition": "quiz_M1-S07 = 100 %"
+    },
+    {
+      "id": "tetu",
+      "neutre": "Têtu",
+      "foot": "Mental d'acier",
+      "condition": "5 exercices réussis après plus de 30 min de chrono"
+    },
+    {
+      "id": "perseverant",
+      "neutre": "Persévérant",
+      "foot": "Endurance",
+      "condition": "10 bonus persévérance"
+    },
+    {
+      "id": "semaine-parfaite",
+      "neutre": "Semaine parfaite",
+      "foot": "Série d'invincibilité",
+      "condition": "rythme cible atteint 4 semaines de suite"
+    },
+    {
+      "id": "remontada",
+      "neutre": "Rattrapage éclair",
+      "foot": "Remontada",
+      "condition": "5 séances de retard ou plus rattrapées en une semaine"
+    },
+    {
+      "id": "sans-filet",
+      "neutre": "Sans filet",
+      "foot": "Clean sheet",
+      "condition": "mission de module réussie sans indice"
+    },
+    {
+      "id": "bandit-15",
+      "neutre": "Bandit 15",
+      "foot": "Bandit 15",
+      "condition": "mission M3-S19 validée"
+    },
+    {
+      "id": "polyglotte",
+      "neutre": "Polyglotte",
+      "foot": "Joueur international",
+      "condition": "100 mots du glossaire maîtrisés (3 bonnes réponses espacées)"
+    },
+    {
+      "id": "plume",
+      "neutre": "Plume",
+      "foot": "Consultant",
+      "condition": "3 write-ups validés"
+    },
+    {
+      "id": "electron-libre",
+      "neutre": "Électron libre",
+      "foot": "Freestyle",
+      "condition": "10 défis de zone libre réussis"
+    },
+    {
+      "id": "gardien-maison",
+      "neutre": "Gardien de la maison",
+      "foot": "Dernier rempart",
+      "condition": "mission M4-S15 validée"
+    },
+    {
+      "id": "fin-de-saison",
+      "neutre": "Fin de saison",
+      "foot": "Champion de la saison 1",
+      "condition": "passage en année 2 validé"
+    }
+  ],
+  "habillages": {
+    "neutre": {
+      "nom": "Opérations",
+      "annee": "Parcours 1",
+      "module": "Zone",
+      "seance": "Session",
+      "mission": "Opération",
+      "restitution": "Débrief",
+      "indices": "Indices",
+      "journal": "Journal de bord",
+      "zone_libre": "Terrain libre",
+      "tampon": "Permission",
+      "retard": "Sessions à rattraper",
+      "badges": "Insignes",
+      "parent": "Superviseur"
+    },
+    "foot": {
+      "nom": "Saison",
+      "annee": "Saison 1",
+      "module": "Journée de championnat",
+      "seance": "Entraînement",
+      "mission": "Match officiel",
+      "restitution": "Conférence d'après-match",
+      "indices": "Consignes du coach",
+      "journal": "Carnet du joueur",
+      "zone_libre": "City stade",
+      "tampon": "Trêve",
+      "retard": "Matchs en retard",
+      "badges": "Trophées",
+      "parent": "Coach"
+    }
+  },
+  "grilles": {
+    "D1": {
+      "sur": 20,
+      "seuil": 12,
+      "criteres": {
+        "resultat": 6,
+        "methode": 4,
+        "explication": 4,
+        "autonomie": 3,
+        "vocabulaire": 3
+      },
+      "reprise_si": [
+        10,
+        11
+      ],
+      "rejouer_si_moins_de": 10
+    },
+    "D2": {
+      "sur": 20,
+      "seuil": 12,
+      "criteres": {
+        "inventaire_schema": 4,
+        "capture": 4,
+        "programme": 4,
+        "audit": 4,
+        "presentation_writeups": 4
+      },
+      "eliminatoires": [
+        "capture sur un autre appareil",
+        "appareil inventorié sans accord",
+        "mot de passe réel dans un livrable"
+      ]
+    },
+    "D3": {
+      "projet_min": 12,
+      "bandit_niveau": 15,
+      "quiz_moyenne_min": 0.7,
+      "seances_min": 129,
+      "seances_total": 172,
+      "missions_requises": [
+        "M0",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8"
+      ],
+      "perseverance_min_moyenne": 15,
+      "modules_perseverance": [
+        "M8",
+        "M9"
+      ]
+    }
+  }
+}
